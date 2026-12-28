@@ -24,9 +24,11 @@ Eine startbare Windows-EXE ohne Installation, kein Admin. Tabs Suche
 (installierte Spiele). Datenbank mit 183 Grafikkarten, 189 CPUs und
 558 Spielen, bei jedem Programmstart automatisch still im Hintergrund
 aktualisiert – die Dateien in `data/` sind diese Online-Datenbank
-(v0.7.0, Cover-URL für 555/558 Spiele, 38 Benchmark-Anker für 19 Spiele, RTX 5070 bevorzugt; Presets als Fundament, bestes Preset für PC + Auflösung vorab ausgewählt). Cover kommen mehrstufig:
+(v0.9.0, Cover-URL für 555/558 Spiele, 92 Benchmark-Anker für 31 Spiele inkl. GameGPU (de.gamegpu.com, aktive Quellenlinks) + Notebookcheck, gegengeprüft, RTX 5070 bevorzugt; Presets als Fundament, bestes Preset für PC + Auflösung vorab ausgewählt). Cover kommen mehrstufig:
 lokaler Cache, Datenbank, Steam, Wikipedia, optional eigene
 RAWG-/SteamGridDB-/IGDB-Keys (nur lokal).
+
+FPS-Limit = Monitor-Hz minus 6 (144 Hz → 138, G-Sync/FreeSync), Anisotrop immer 16x; Forza/Rennspiele leichter kalibriert, höhere Render-FPS wenn das Spiel leicht läuft.
 
 Kontakt / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
@@ -51,9 +53,11 @@ One runnable Windows EXE, no installation, no admin. Tabs Search
 (all games, newest + best rated first) and Library (installed games).
 Database with 183 GPUs, 189 CPUs and 558 games, automatically updated
 silently in the background on every program start – the files in
-`data/` are this online database (v0.7.0, cover URL for 555/558
-games, 38 benchmark anchors for 19 games, RTX 5070 preferred; presets as the foundation, best preset for your PC + resolution preselected). Covers resolve in stages: local cache, database, Steam,
+`data/` are this online database (v0.9.0, cover URL for 555/558
+games, 92 benchmark anchors for 31 games incl. GameGPU (de.gamegpu.com, active source links) + Notebookcheck, cross-checked, RTX 5070 preferred; presets as the foundation, best preset for your PC + resolution preselected). Covers resolve in stages: local cache, database, Steam,
 Wikipedia, optional personal RAWG/SteamGridDB/IGDB keys (local only).
+
+FPS limit = monitor Hz minus 6 (144 Hz → 138, G-Sync/FreeSync), anisotropic always 16x; Forza/racing calibrated lighter, higher rendered FPS when a game runs light.
 
 Contact / imprint: kuromi@mail.ch · github.com/kuromi-dev
 
