@@ -1,4 +1,4 @@
-# Kuromi Settings v1.15
+# Kuromi Settings v1.16
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.0.0 eingebettet (92 Benchmark-Anker/31 Spiele, inkl. GameGPU + Notebookcheck mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 558 Spiele);
+Datenbank v1.3.0 eingebettet (191 Benchmark-Anker/72 Spiele, inkl. GameGPU + Notebookcheck + TechPowerUp mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 559 Spiele);
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.15` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.16` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,7 +45,7 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.0.0 embedded (92 benchmark anchors/31 games, incl. GameGPU + Notebookcheck with source links in app/PDF) (183 GPUs, 189 CPUs, 558 games); online
+Database v1.3.0 embedded (191 benchmark anchors/72 games, incl. GameGPU + Notebookcheck + TechPowerUp with source links in app/PDF) (183 GPUs, 189 CPUs, 559 games); online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
@@ -73,3 +73,5 @@ v1.15: Niedrig-Preset repariert – Qualitäts-/Auto-/Raytracing-Modi nie pausch
 v1.15: Mindestframes um 50 halten, nie unter 45 – teure Regler/DLSS-Stufe reduzieren statt FPS absenken, Bildgenerierung dazuschalten für flüssige Anzeige. Kein Hoch-Smart mit 36-44 Render-FPS mehr, wenn eine flüssige Alternative existiert. / v1.15: minimum frames around 50, never below 45 – reduce expensive sliders/DLSS step instead of lowering FPS, add frame generation for fluid display. No more High-smart at 36-44 rendered FPS when a fluid alternative exists.
 
 v1.15: Resolution Multiplier für alle Spiele – 1080p Basis x1,0, 1440p x0,72, 4K x0,44 (statt zu steiler alter Faktoren, 1080p Ultra war fast gleich 4K Smart). Darauf Smart-Preset x1,15, DLSS Qualität x1,38 / Ausgewogen x1,55 / Leistung x1,75, Bildgenerierung 2x Anzeige x1,70. Gemessene Benchmark-Anker (102 Anker/36 Spiele, Quellen-Priorität: YouTube-Grundsteine GeraltBenchmarks (youtube.com/@GeraltBenchmarks), PC Support & Gaming Test, Zwormz Gaming; YouTube/Benchmark [Spiel]+[GPU] 4K FPS, Digital Foundry Optimized Settings, PCGH/TechPowerUp/ComputerBase, GameGPU/Notebookcheck) sind die Basis und dominieren das Modell stärker; VRAM wird nicht mehr doppelt gezählt. QR-Code und „Echte FPS melden“-Button entfernt. / v1.15: resolution multiplier for all games – 1080p base x1.0, 1440p x0.72, 4K x0.44 (instead of the too-steep old factors; 1080p Ultra was almost equal to 4K smart). On top smart preset x1.15, DLSS Quality x1.38 / Balanced x1.55 / Performance x1.75, 2x frame generation display x1.70. Measured benchmark anchors (102 anchors/36 games, source priority: YouTube foundations GeraltBenchmarks (youtube.com/@GeraltBenchmarks), PC Support & Gaming Test, Zwormz Gaming; YouTube/benchmark [game]+[GPU] 4K FPS, Digital Foundry optimized settings, PCGH/TechPowerUp/ComputerBase, GameGPU/Notebookcheck) are the basis and dominate the model more strongly; VRAM is no longer double-counted. QR code and “Report real FPS” button removed.
+
+v1.16: Alles genau geprüft, genug Anker: DB v1.3.0, 559 Spiele (Marvel's Spider-Man 2 neu), 165 Benchmark-Anker für 52 Spiele (GameGPU 1440p Max, Notebookcheck Ultra nativ 1440p/4K, TechPowerUp-Messwerte, YouTube-Grundsteine GeraltBenchmarks/PC Support & Gaming Test). Quellenqualität gewichtet (Originalmessung > YouTube-Overlay > Zweitverwerter > offizieller Zielwert/ohne URL), widersprüchliche Ausreißer werden verworfen statt blind gemittelt, unverifizierter Crimson-YouTube-Anker entfernt, offizielle Zielwerte ehrlich gekennzeichnet, GTA VI nur Schätzung/inoffiziell. Harte Frame-Caps: Elden Ring/Sekiro 60, Armored Core VI 120 – mehr wird nicht versprochen. Tabellen (gpu_tier_index/game_anchors/setting_weights) synchron zur Spiele-DB. Verteilung RTX 5070 4K Qualität+FG: Epic 152 / Ultra 267 / Hoch 136 / Mittel 4 / Niedrig 0, nur 7 unter 49,5 Render-FPS, keiner unter 45. / v1.16: everything checked carefully, enough anchors: DB v1.3.0, 559 games (Marvel's Spider-Man 2 new), 165 benchmark anchors for 52 games (GameGPU 1440p max, Notebookcheck Ultra native 1440p/4K, TechPowerUp measurements, YouTube foundations GeraltBenchmarks/PC Support & Gaming Test). Source quality weighted (original measurement > YouTube overlay > secondary aggregator > official target/no URL), contradictory outliers dropped instead of blindly averaged, unverified Crimson YouTube anchor removed, official targets honestly labelled, GTA VI estimate/unofficial only. Hard frame caps: Elden Ring/Sekiro 60, Armored Core VI 120 – no more promised. Tables (gpu_tier_index/game_anchors/setting_weights) in sync with the game DB. Distribution RTX 5070 4K quality+FG: Epic 152 / Ultra 267 / High 136 / Medium 4 / Low 0, only 7 below 49.5 rendered FPS, none below 45.
