@@ -1,5 +1,5 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "gpu_tier_index": [
   {
    "gpu_id": "geforce-gtx-1060-6gb",
