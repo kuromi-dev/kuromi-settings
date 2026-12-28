@@ -14,17 +14,17 @@ der geschätzte Bereich passt sich sofort an.
 
 Modi: Mehr FPS ohne Bildgenerierung (niedrige Settings, hohe native
 FPS), Hohe Qualität ohne Bildgenerierung (maximale Settings, Basis
-ab 45, ca. 45–55 Render-FPS), Hohe Qualität mit
-Bildgenerierung (konstantes Fundament ca. 45–55 Render-FPS, darauf
+min. 50, ca. 50–60 Render-FPS), Hohe Qualität mit
+Bildgenerierung (konstantes Fundament ca. 50–60 Render-FPS, darauf
 maximale Bildqualität, Bildgenerierung höchstens 2x) und Raytracing
-(Fundament ca. 45–55 Render-FPS, maximale Settings darauf).
+(Fundament ca. 50–60 Render-FPS, maximale Settings darauf).
 
 Eine startbare Windows-EXE ohne Installation, kein Admin. Tabs Suche
 (alle Spiele, neueste + bestbewertet zuerst) und Bibliothek
 (installierte Spiele). Datenbank mit 183 Grafikkarten, 189 CPUs und
 558 Spielen, bei jedem Programmstart automatisch still im Hintergrund
 aktualisiert – die Dateien in `data/` sind diese Online-Datenbank
-(v0.9.0, Cover-URL für 555/558 Spiele, 92 Benchmark-Anker für 31 Spiele inkl. GameGPU (de.gamegpu.com, aktive Quellenlinks) + Notebookcheck, gegengeprüft, RTX 5070 bevorzugt; Presets als Fundament, bestes Preset für PC + Auflösung vorab ausgewählt). Cover kommen mehrstufig:
+(v1.0.0, Cover-URL für 555/558 Spiele, 92 Benchmark-Anker für 31 Spiele inkl. GameGPU (de.gamegpu.com, aktive Quellenlinks) + Notebookcheck, gegengeprüft, RTX 5070 bevorzugt; Presets als Fundament, bestes Preset für PC + Auflösung vorab ausgewählt). Cover kommen mehrstufig:
 lokaler Cache, Datenbank, Steam, Wikipedia, optional eigene
 RAWG-/SteamGridDB-/IGDB-Keys (nur lokal).
 
@@ -43,17 +43,17 @@ the estimated range updates right away.
 
 Modes: More FPS without frame generation (low settings, high native
 FPS), High quality without frame generation (maximum settings,
-foundation from 45, approx. 45–55 rendered FPS), High quality
-with frame generation (constant foundation approx. 45–55 rendered
+foundation min. 50, approx. 50–60 rendered FPS), High quality
+with frame generation (constant foundation approx. 50–60 rendered
 FPS, maximum image quality on top, frame generation at most 2x) and
-Ray tracing (foundation approx. 45–55 rendered FPS, maximum settings
+Ray tracing (foundation approx. 50–60 rendered FPS, maximum settings
 on top).
 
 One runnable Windows EXE, no installation, no admin. Tabs Search
 (all games, newest + best rated first) and Library (installed games).
 Database with 183 GPUs, 189 CPUs and 558 games, automatically updated
 silently in the background on every program start – the files in
-`data/` are this online database (v0.9.0, cover URL for 555/558
+`data/` are this online database (v1.0.0, cover URL for 555/558
 games, 92 benchmark anchors for 31 games incl. GameGPU (de.gamegpu.com, active source links) + Notebookcheck, cross-checked, RTX 5070 preferred; presets as the foundation, best preset for your PC + resolution preselected). Covers resolve in stages: local cache, database, Steam,
 Wikipedia, optional personal RAWG/SteamGridDB/IGDB keys (local only).
 
@@ -62,3 +62,6 @@ FPS limit = monitor Hz minus 6 (144 Hz → 138, G-Sync/FreeSync), anisotropic al
 Contact / imprint: kuromi@mail.ch · github.com/kuromi-dev
 
 Merksatz: 45–50 Render-FPS = Minimum für 2x Bildgenerierung (Story direkt, kaum Bildfehler); 55–60 = Sweetspot für 3x/4x MFG, unter 55 entkoppelt MFG. Empfehlung bleibt max. 2x, MFG nur optional/manuell. / Rule of thumb: 45-50 rendered FPS = minimum for 2x frame generation; 55-60 = sweet spot for 3x/4x MFG, below 55 MFG decouples. Recommendation max. 2x.
+
+Tool-Logik v1.11: echter Benchmark-Anker (PCGH/ComputerBase/TechPowerUp/Notebookcheck/GameGPU) -> GPU-Rohleistung als Prozent (RTX 4070=100 %, RTX 5070=116 %) -> Einzel-Regler-Kosten (Optimized Settings, Digital Foundry/Hardware Unboxed/PCGH) -> DLSS Quality 4K +40 % (Band +35 bis +45 %), 2x Frame Generation Faktor 1,70 (Band 1,65-1,75 statt 2,0). Ziel ca. ±3 FPS nur bei nahem Anker, sonst ehrlich ±5-10 FPS mit Konfidenz.
+Tool logic v1.11: real benchmark anchor (PCGH/ComputerBase/TechPowerUp/Notebookcheck/GameGPU) -> raw GPU performance as a percentage (RTX 4070=100%, RTX 5070=116%) -> individual slider costs (optimized settings, Digital Foundry/Hardware Unboxed/PCGH) -> DLSS Quality 4K +40% (band +35 to +45%), 2x frame generation factor 1.70 (band 1.65-1.75 instead of 2.0). Target approx. ±3 FPS only for a close anchor, otherwise honestly ±5-10 FPS with confidence.
