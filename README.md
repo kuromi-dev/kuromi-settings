@@ -1,4 +1,4 @@
-# Kuromi Settings v1.18
+# Kuromi Settings v1.19
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.18` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.19` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -79,3 +79,5 @@ v1.18: Noch mehr echte Anker gesucht und geprüft, keine erfundenen FPS: DB v1.5
 
 v1.18: Weitere 84 gemessene Anker (DB v1.5.0, 398 Anker/109 Spiele): TechSpot/Hardware Unboxed (007 First Light, Dying Light: The Beast, Delta Force, RX 9070 XT in Clair Obscur/AC Shadows/Battlefield 6/Borderlands 4/Crimson Desert u. a.), ComputerBase RX-9070-XT-Testparcours mit ersten RTX-4070-Super- und RX-9070-XT-Ankern (Wukong, COD Black Ops 6, FF XVI, Ghost of Tsushima, God of War Ragnarök, Horizon Forbidden West, Indiana Jones RT, Kingdom Come II, Outcast), Notebookcheck RTX-4080-Desktop (Dragon's Dogma 2, Alone in the Dark, Hellblade II, S.T.A.L.K.E.R. 2, The First Descendant), GameGPU War Thunder Max Path Tracing RTX 5070. Keine Schätzseiten, keine erfundenen Overlay-FPS. / v1.18: 84 more measured anchors (DB v1.5.0, 398 anchors/109 games) from TechSpot/Hardware Unboxed, ComputerBase (first RTX 4070 Super / RX 9070 XT anchors), Notebookcheck RTX 4080 desktop and GameGPU War Thunder path tracing. No estimate sites, no invented overlay FPS.
 Zusätzlich Notebookcheck/TechPowerUp/ComputerBase/GameGPU: Pragmata, Ratchet & Clank: Rift Apart, Dead Island 2, Atomfall, Nioh 3 und Dying Light: The Beast High nativ. / Additionally Notebookcheck/TechPowerUp/ComputerBase/GameGPU: Pragmata, Ratchet & Clank: Rift Apart, Dead Island 2, Atomfall, Nioh 3 and Dying Light: The Beast High native.
+
+v1.19: DLSS aktiv => klassisches Anti-Aliasing (MSAA/TAA/FXAA/SMAA, inkl. Reflexions-MSAA) aus bzw. niedrigste DLSS-Standardstufe, nie MSAA 4x zusätzlich zu DLSS. Crimson-Desert-PDF korrigiert (vorher MSAA 4x trotz DLSS Qualität). Manuelles MSAA/TAA unter DLSS bleibt möglich, warnt aber. / v1.19: DLSS active => classic anti-aliasing (MSAA/TAA/FXAA/SMAA, incl. reflection MSAA) off / lowest DLSS-default step, never MSAA 4x on top of DLSS. Crimson Desert PDF fixed (previously MSAA 4x despite DLSS Quality). Manual MSAA/TAA under DLSS stays possible but warns.
