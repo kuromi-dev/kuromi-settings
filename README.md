@@ -1,4 +1,4 @@
-# Kuromi Settings v1.29
+# Kuromi Settings v1.30
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.29` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.30` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -96,3 +96,5 @@ v1.27: Drei Fenster statt Auflösungsvergleich (alle gewählte Auflösung, bei 4
 v1.28: Wunsch-FPS-Solver mit verbindlicher Frame-Generation-Weiche (Input-Lag-Schutz) – Eingabegerät in den Einstellungen wählen (Controller Standard oder Maus/Tastatur). Wunsch-FPS ≤75: Bildgenerierung immer Aus (Faktor „–“), Ziel zu 100 % über echte Render-FPS (z. B. Wukong Wunsch 60 ≈ 67 echte FPS, kein Raytracing-Hoch mit FG). Wunsch-FPS >75: 2x Bildgenerierung nur, wenn Wunsch/1,70 und die tatsächlichen Render-FPS mindestens 48 (Controller) bzw. 58 (Maus/Tastatur) betragen; Raytracing/teure Regler werden nie so hochgedreht, dass Render-FPS mit FG unter diese Grenze fallen. / v1.28: desired-FPS solver with a binding frame-generation gate (input-lag protection) – choose the input device in Settings (controller default or mouse/keyboard). Desired FPS ≤75: frame generation always Off (factor “–”), target reached 100% via real rendered FPS (e.g. Wukong desired 60 ≈ 67 real FPS, no ray-tracing raise with FG). Desired FPS >75: 2x frame generation only if desired/1.70 and actual rendered FPS are at least 48 (controller) or 58 (mouse/keyboard); ray tracing/expensive sliders are never raised so far that rendered FPS with FG fall below that floor.
 
 v1.29: Links Individual-Karte statt Max-144-Hz-Karte (Wunsch-FPS aus den Einstellungen, mit −5/+5 direkt auf der Karte), Mitte Hoch, rechts Auto. Alle drei Karten sind anklickbar und übernehmen ihre Settings unten in die Hauptansicht. Manuelle Setting-Änderungen zeigen oben live die FPS-Rechnung gegenüber der gewählten Karte, z. B. 94 +5 = 99 FPS. Enthält v1.28 FG-Weiche: Wunsch ≤75 immer ohne Bildgenerierung (echte Render-FPS), darüber 2x nur ab 48 Render-FPS Controller / 58 Maus-Tastatur. / v1.29: left Individual card instead of the max-144-Hz card (desired FPS from Settings, with −5/+5 directly on the card), middle High, right Auto. All three cards are clickable and apply their settings below in the main view. Manual setting changes show the live FPS equation at the top versus the selected card, e.g. 94 +5 = 99 FPS. Includes the v1.28 FG gate: desired ≤75 always without frame generation (real rendered FPS), above that 2x only from 48 rendered FPS controller / 58 mouse-keyboard.
+
+v1.30: Klick auf Hoch-Karte bei Spielen ohne Bildgenerierung (z. B. Final Fantasy VII Rebirth) repariert – kein „Ungültiger Wert –“ mehr. Gesamt-FPS-Differenz gegenüber aktuell im Spiel stimmt jetzt mit den Regler-Deltas überein (statt +0 trotz −19 FPS). Auf den Preset-Kacheln steht unter den FPS die Änderung als Pfeil, z. B. 75 → 91 FPS (+16). / v1.30: clicking the High card for games without frame generation (e.g. Final Fantasy VII Rebirth) fixed – no more “invalid value –”. Total FPS difference vs. current in game now matches the slider deltas (instead of +0 despite −19 FPS). Preset cards show the change below the FPS as an arrow, e.g. 75 → 91 FPS (+16). Bei installierten Spielen hat jeder abweichende Wert einen Button „Nur diesen übernehmen“ (nur dieser Wert wird mit Backup in die Spiel-Config geschrieben). / For installed games, every differing value has an “Apply only this one” button (only that value is written to the game config, with backup).
