@@ -1,4 +1,4 @@
-# Kuromi Settings v1.25
+# Kuromi Settings v1.26
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.7.0 eingebettet (363 Benchmark-Anker/103 Spiele, inkl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 559 Spiele);
+Datenbank v1.8.0 eingebettet (350 Benchmark-Anker/103 Spiele, inkl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 559 Spiele);
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.25` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.26` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,7 +45,7 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.7.0 embedded (363 benchmark anchors/103 games, incl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus with source links in app/PDF) (183 GPUs, 189 CPUs, 559 games); online
+Database v1.8.0 embedded (350 benchmark anchors/103 games, incl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus with source links in app/PDF) (183 GPUs, 189 CPUs, 559 games); online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
@@ -89,3 +89,4 @@ v1.23: Validierung & Sonderfälle – Engine-FPS-Caps (60 FPS ab 58 erreicht, An
 v1.22: Engine-Regeln – FPS = min(GPU, CPU-Stadt), 1%-Low an CPU/Crowd gekoppelt, Smart-Overrides (teure Regler senken, Lighting nicht Max, RR aus, RT-Geometrie/Schatten aus + RT-GI mittel, Dynamic Resolution aus, 6-Kern Crowd Mittel, VRAM-Reserve 0,8 GB), Ziel 50-55 Render-FPS mit FG (60+ ohne FG/Maus), FG-Faktor 1,70, FPS-Limit Monitor-Hz minus 6, Reflex/Low Latency an, kein FG oder 70+ nativ = FG aus mit Faktor „–“. Saubere Anzeige, keine falschen Warnungen/Info-Banner – Monitor-Hz ist Obergrenze, kein Muss: 70 Render-FPS ohne Bildgenerierung bei 144 Hz heißt „Flüssig“, nicht „Unter Ziel“ (flüssig = ohne FG min. 60 FPS, mit FG min. 50 Render-FPS und deutlich über 60 Anzeige-FPS). Nur echte Warnungen (VRAM über Limit mit finalem Wert, unter Fundament/nicht flüssig, Anker-Konflikt, manuelles MSAA unter DLSS, nicht verfügbares FG/RT im gewählten Modus), keine Doppel-Warnungen, kein Merksatz-/Frame-Cap-/RR-Info-Banner, kein Banner zu verifizierten Spielmenü-Einträgen/allgemeinen Tipps. Basis-/Genauigkeits-/Auto-Texte kurz und sauber. fpsgauge-Zweitverwerter-Anker entfernt (35), DB v1.7.0 mit 363 Ankern/103 Spielen – nur Originalquellen werden angezeigt. / v1.22: engine rules – FPS = min(GPU, CPU-city), 1% low coupled to CPU/crowd, smart overrides (lower expensive sliders, lighting not Max, RR off, RT geometry/shadows off + RT GI medium, dynamic resolution off, 6-core crowd Medium, 0.8 GB VRAM headroom), target 50-55 rendered FPS with FG (60+ without FG/mouse), FG factor 1.70, FPS limit monitor Hz minus 6, Reflex/low latency on, no FG or 70+ native = FG off with factor “–”. Clean display, no false warnings/info banners – monitor Hz is a ceiling, not a must: 70 rendered FPS without frame generation at 144 Hz is “Fluid”, not “Below target” (fluid = min. 60 FPS without FG, min. 50 rendered FPS with FG and well above 60 displayed FPS). Only real warnings, no duplicates, no rule-of-thumb/frame-cap/RR info banners, no verified-menu/general-tips banner. Short clean basis/accuracy/auto texts. fpsgauge secondary-aggregator anchors removed (35), DB v1.7.0 with 363 anchors/103 games – only original sources shown.
 v1.24: Wunsch-FPS (mindestens, leer = aus) – z. B. 90 eingeben, vom empfohlenen Preset aus werden nur so viele Grafik-Regler gezielt gesenkt (teure zuerst, Texturen/Modelle/Anisotrop 16x bleiben hoch), bis die geschätzten Anzeige-FPS 12 % über dem Wunsch liegen (Individual-Preset, Minimum 10-15 % höher); schon darüber unverändert, Spiel-/CPU-Cap ehrlich als nicht erreichbar gewarnt, angepasste Regler werden in App/PDF genannt. / v1.24: Desired FPS (minimum, empty = off) – enter e.g. 90 and only as many graphics sliders are lowered from the recommended preset as needed (expensive first, textures/models/anisotropic 16x stay high) to reach 12% above it in estimated displayed FPS (individual preset, minimum 10-15% higher); already above it unchanged, game/CPU cap honestly warned as unreachable, lowered sliders are named in app/PDF.
 v1.25: Individual-Preset bei den Presets (Individuell + FPS dahinter, FPS in den Einstellungen festlegen, Ziel +12 %); Bibliothek nur wirklich installierte Spiele mit vorhandener Spiel-EXE (3DMark/Benchmarks und Leichen ohne EXE raus); Einstellungsdatei je Spiel finden (bekannte Orte u. a. PCGamingWiki + übliche Speicherorte), auslesen und mit Preset vergleichen (Unterschiede + Plus/Minus-FPS in der Hauptanzeige); Preset direkt im Spiel anwenden mit Backup vorher. / v1.25: Individual preset among the presets (Individual + FPS, set FPS in Settings, aim +12%); library only truly installed games with an existing game EXE (3DMark/benchmarks and leftovers without EXE removed); find each game settings file (known locations incl. PCGamingWiki + usual places), read and compare with the preset (differences + plus/minus FPS in the main display); apply the preset directly in game with a backup first.
+v1.26: Screenshot-Fixes – kein NaN mehr in der Hauptanzeige; CPU-Stadt-Deckel begrenzt nur noch den 1%-Low in Städten, nicht die typischen FPS, Auflösungsvergleich mit denselben Settings (nicht mehr 85/85/85); keine doppelten Wunsch-FPS-Warnungen; dev.to/grafickekarty-Zweitquellen-Anker entfernt (DB v1.8.0, 350 Anker/103 Spiele), dadurch kein falscher Cyberpunk-Anker-Konflikt; 1%-Low nie über Render-FPS (Frame Generation hebt ihn nicht proportional); Individual-Preset passt Settings an, um Wunsch-FPS zu erreichen (Ziel +12 %, akzeptiert ab +10 %), statt CPU-Limit als „geht nicht“ zu melden. / v1.26: screenshot fixes – no more NaN in the main display; CPU city cap only limits the 1% low in cities, not typical FPS, resolution comparison with identical settings (no more 85/85/85); no duplicate desired-FPS warnings; dev.to/grafickekarty secondary-source anchors removed (DB v1.8.0, 350 anchors/103 games), removing the false Cyberpunk anchor conflict; 1% low never above rendered FPS (frame generation does not raise it proportionally); individual preset adjusts settings to reach desired FPS (aim +12%, accepted from +10%) instead of reporting a CPU limit as impossible.
