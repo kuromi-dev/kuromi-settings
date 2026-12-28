@@ -14,10 +14,10 @@ der geschätzte Bereich passt sich sofort an.
 
 Modi: Mehr FPS ohne Bildgenerierung (niedrige Settings, hohe native
 FPS), Hohe Qualität ohne Bildgenerierung (maximale Settings, Basis
-knapp über 60, ca. 60–68 Render-FPS), Hohe Qualität mit
-Bildgenerierung (konstantes Fundament ca. 60–68 Render-FPS, darauf
+ab 45, ca. 45–55 Render-FPS), Hohe Qualität mit
+Bildgenerierung (konstantes Fundament ca. 45–55 Render-FPS, darauf
 maximale Bildqualität, Bildgenerierung höchstens 2x) und Raytracing
-(Fundament ca. 60–70 Render-FPS, maximale Settings darauf).
+(Fundament ca. 45–55 Render-FPS, maximale Settings darauf).
 
 Eine startbare Windows-EXE ohne Installation, kein Admin. Tabs Suche
 (alle Spiele, neueste + bestbewertet zuerst) und Bibliothek
@@ -41,10 +41,10 @@ the estimated range updates right away.
 
 Modes: More FPS without frame generation (low settings, high native
 FPS), High quality without frame generation (maximum settings,
-foundation just above 60, approx. 60–68 rendered FPS), High quality
-with frame generation (constant foundation approx. 60–68 rendered
+foundation from 45, approx. 45–55 rendered FPS), High quality
+with frame generation (constant foundation approx. 45–55 rendered
 FPS, maximum image quality on top, frame generation at most 2x) and
-Ray tracing (foundation approx. 60–70 rendered FPS, maximum settings
+Ray tracing (foundation approx. 45–55 rendered FPS, maximum settings
 on top).
 
 One runnable Windows EXE, no installation, no admin. Tabs Search
@@ -56,3 +56,5 @@ games, 38 benchmark anchors for 19 games, RTX 5070 preferred; presets as the fou
 Wikipedia, optional personal RAWG/SteamGridDB/IGDB keys (local only).
 
 Contact / imprint: kuromi@mail.ch · github.com/kuromi-dev
+
+Merksatz: 45–50 Render-FPS = Minimum für 2x Bildgenerierung (Story direkt, kaum Bildfehler); 55–60 = Sweetspot für 3x/4x MFG, unter 55 entkoppelt MFG. Empfehlung bleibt max. 2x, MFG nur optional/manuell. / Rule of thumb: 45-50 rendered FPS = minimum for 2x frame generation; 55-60 = sweet spot for 3x/4x MFG, below 55 MFG decouples. Recommendation max. 2x.
