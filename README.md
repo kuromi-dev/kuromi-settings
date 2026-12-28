@@ -24,7 +24,7 @@ Eine startbare Windows-EXE ohne Installation, kein Admin. Tabs Suche
 (installierte Spiele). Datenbank mit 183 Grafikkarten, 189 CPUs und
 558 Spielen, bei jedem Programmstart automatisch still im Hintergrund
 aktualisiert – die Dateien in `data/` sind diese Online-Datenbank
-(v0.6.0, Cover-URL für 555/558 Spiele). Cover kommen mehrstufig:
+(v0.7.0, Cover-URL für 555/558 Spiele, 38 Benchmark-Anker für 19 Spiele, RTX 5070 bevorzugt; Presets als Fundament, bestes Preset für PC + Auflösung vorab ausgewählt). Cover kommen mehrstufig:
 lokaler Cache, Datenbank, Steam, Wikipedia, optional eigene
 RAWG-/SteamGridDB-/IGDB-Keys (nur lokal).
 
@@ -51,8 +51,8 @@ One runnable Windows EXE, no installation, no admin. Tabs Search
 (all games, newest + best rated first) and Library (installed games).
 Database with 183 GPUs, 189 CPUs and 558 games, automatically updated
 silently in the background on every program start – the files in
-`data/` are this online database (v0.6.0, cover URL for 555/558
-games). Covers resolve in stages: local cache, database, Steam,
+`data/` are this online database (v0.7.0, cover URL for 555/558
+games, 38 benchmark anchors for 19 games, RTX 5070 preferred; presets as the foundation, best preset for your PC + resolution preselected). Covers resolve in stages: local cache, database, Steam,
 Wikipedia, optional personal RAWG/SteamGridDB/IGDB keys (local only).
 
 Contact / imprint: kuromi@mail.ch · github.com/kuromi-dev
