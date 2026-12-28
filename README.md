@@ -1,71 +1,75 @@
-# Kuromi Settings
+# Kuromi Settings v1.15
 
-![Kuromi](icon.png)
+Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
+Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
+(Grafikkarte, CPU, Monitor-Auflösung + Hz, RAM), darunter manuell
+änderbar. Tabs Suche / Bibliothek (installierte Spiele: Steam, Epic, GOG, EA, Ubisoft, Xbox, Battle.net, Verknüpfungen, Spieleordner; ohne DB-Eintrag manuell zuordenbar) /
+Cover + Name links oben, großer geschätzter
+FPS-Bereich (kein Auslesen im Spiel), Auflösungsvergleich
+1080p/1440p/4K, darunter alle Settings deutsch zuerst mit Menüpfad,
+jedes änderbar mit sofortiger Anpassung des geschätzten Bereichs.
+Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe Qualität ohne Bildgenerierung (maximale Settings, Basis min. 50 (Korridor 50–60 Render-FPS, ohne FG min. 60)) / Hohe Qualität mit Bildgenerierung (konstantes Fundament 50–60 Render-FPS, darauf maximale Bildqualität, max. 2x) / Raytracing (Fundament 50–60 Render-FPS, maximale Settings darauf, gute Grafik, RT-Unterregler, Spiele ohne RT ehrlich gekennzeichnet). FPS-Limit = Monitor-Hz minus 6 (144 Hz → 138), Anisotrop immer 16x, HDR immer Aus, typische FPS groß mit enger Spanne ±8-10 %. Bildgenerierung 3x/4x nur manuell. Spiele-Standard-Sortierung Neueste + Bestbewertet (release_year/metacritic/popularity_score), Sortieroptionen in der UI. Cover mehrstufig: lokaler Cache Daten/cover (offline), DB cover_url (555/558 live geprüft), Steam Store API, Steam-CDN, Namenssuche, Wikipedia, optional RAWG/SteamGridDB/IGDB mit lokalem Key in den Einstellungen; sonst Platzhalter mit vollem Spielnamen (keine Buchstaben).
+PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
+beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-## Deutsch
+Datenbank v1.0.0 eingebettet (92 Benchmark-Anker/31 Spiele, inkl. GameGPU + Notebookcheck mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 558 Spiele);
+Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
+`https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
+in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
+`Daten/db`. Ein Check beim Start + Knopf, kein Dauer-Polling,
+Hintergrund-CPU praktisch null.
 
-Kuromi Settings zeigt dir für jedes Spiel die optimalen Grafik-
-Einstellungen für deinen PC: Grafikkarte, CPU, Monitor-Auflösung und
-Hz werden automatisch erkannt, du wählst Spiel, Auflösung
-(1080p/1440p/4K) und Modus – und siehst alle Einstellungen sauber
-auf Deutsch mit Menüpfad, groß den geschätzten FPS-Bereich und den
-Vergleich für alle Auflösungen. Jede Einstellung kannst du ändern,
-der geschätzte Bereich passt sich sofort an.
+## Bauen / Build
 
-Modi: Mehr FPS ohne Bildgenerierung (niedrige Settings, hohe native
-FPS), Hohe Qualität ohne Bildgenerierung (maximale Settings, Basis
-min. 50, ca. 50–60 Render-FPS), Hohe Qualität mit
-Bildgenerierung (konstantes Fundament ca. 50–60 Render-FPS, darauf
-maximale Bildqualität, Bildgenerierung höchstens 2x) und Raytracing
-(Fundament ca. 50–60 Render-FPS, maximale Settings darauf).
+```sh
+gzip -9 -f -k data/games.json   # Spiele-DB komprimiert einbetten
+python3 tools_make_syso.py   # Icon + Manifest als EXE-Ressource
+GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -ldflags "-H windowsgui -s -w" -o Kuromi-Settings.exe .
+go test ./...
+./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
+```
 
-Eine startbare Windows-EXE ohne Installation, kein Admin. Tabs Suche
-(alle Spiele, neueste + bestbewertet zuerst) und Bibliothek
-(installierte Spiele). Datenbank mit 183 Grafikkarten, 189 CPUs und
-558 Spielen, bei jedem Programmstart automatisch still im Hintergrund
-aktualisiert – die Dateien in `data/` sind diese Online-Datenbank
-(v1.0.0, Cover-URL für 555/558 Spiele, 92 Benchmark-Anker für 31 Spiele inkl. GameGPU (de.gamegpu.com, aktive Quellenlinks) + Notebookcheck, gegengeprüft, RTX 5070 bevorzugt; Presets als Fundament, bestes Preset für PC + Auflösung vorab ausgewählt). Cover kommen mehrstufig:
-lokaler Cache, Datenbank, Steam, Wikipedia, optional eigene
-RAWG-/SteamGridDB-/IGDB-Keys (nur lokal).
-
-FPS-Limit = Monitor-Hz minus 6 (144 Hz → 138, G-Sync/FreeSync), Anisotrop immer 16x; Forza/Rennspiele leichter kalibriert, höhere Render-FPS wenn das Spiel leicht läuft.
-
-Kontakt / Impressum: kuromi@mail.ch · github.com/kuromi-dev
+Paket: Ordner `Kuromi Settings v1.15` mit EXE, ANLEITUNG.txt/.pdf,
+icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
 
-Kuromi Settings shows you the optimal graphics settings for every
-game on your PC: GPU, CPU, monitor resolution and Hz are detected
-automatically, you pick a game, resolution (1080p/1440p/4K) and mode
-– and see all settings clearly with menu paths, the big estimated FPS
-range and the comparison for all resolutions. Change any setting and
-the estimated range updates right away.
+One runnable Windows EXE, no installation (Go, Edge app window like
+Kuromi Steam Switcher, no admin). Detected hardware on top (GPU, CPU,
+monitor resolution + Hz, RAM), manual changes below. Tabs Search /
+Library (installed games: Steam, Epic, GOG, EA, Ubisoft, Xbox, Battle.net, shortcuts, game folders; assign manually if no DB entry). Cover + name
+top left, big estimated FPS range (not measured in game), resolution
+comparison 1080p/1440p/4K, all settings below, German first with menu
+path, each changeable with the estimated range updating right away.
+Modes: More FPS (without frame generation, low settings, high native FPS) / High quality without frame generation (maximum settings, foundation min. 50 (corridor 50–60 rendered FPS, without FG min. 60)) / High quality with frame generation (50–60 rendered FPS foundation, at most 2x) / Ray tracing (50 FPS foundation, good graphics, max FPS, RT sub-settings, games without RT honestly labelled). FPS limit = monitor Hz minus 6 (144 Hz → 138), anisotropic always 16x, HDR always Off, typical FPS big with narrow ±8-10% range. Frame generation 3x/4x manual only. Default game sorting newest + best rated (release_year/metacritic/popularity_score), sorting options in the UI. Covers in stages: local cache Daten/cover (offline), DB cover_url (555/558 verified live), Steam Store API, Steam CDN, name search, Wikipedia, optional RAWG/SteamGridDB/IGDB with a local key in settings; otherwise a full-name placeholder (no initials).
+PDF export, DE/EN language, bilingual imprint, close menu
+quit/tray/taskbar/cancel, minimize to taskbar.
 
-Modes: More FPS without frame generation (low settings, high native
-FPS), High quality without frame generation (maximum settings,
-foundation min. 50, approx. 50–60 rendered FPS), High quality
-with frame generation (constant foundation approx. 50–60 rendered
-FPS, maximum image quality on top, frame generation at most 2x) and
-Ray tracing (foundation approx. 50–60 rendered FPS, maximum settings
-on top).
+Database v1.0.0 embedded (92 benchmark anchors/31 games, incl. GameGPU + Notebookcheck with source links in app/PDF) (183 GPUs, 189 CPUs, 558 games); online
+update via GitHub JSON with embedded/cache fallback in `Daten/db`.
+One check on start plus a button, no constant polling, background
+CPU practically zero.
 
-One runnable Windows EXE, no installation, no admin. Tabs Search
-(all games, newest + best rated first) and Library (installed games).
-Database with 183 GPUs, 189 CPUs and 558 games, automatically updated
-silently in the background on every program start – the files in
-`data/` are this online database (v1.0.0, cover URL for 555/558
-games, 92 benchmark anchors for 31 games incl. GameGPU (de.gamegpu.com, active source links) + Notebookcheck, cross-checked, RTX 5070 preferred; presets as the foundation, best preset for your PC + resolution preselected). Covers resolve in stages: local cache, database, Steam,
-Wikipedia, optional personal RAWG/SteamGridDB/IGDB keys (local only).
+Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
-FPS limit = monitor Hz minus 6 (144 Hz → 138, G-Sync/FreeSync), anisotropic always 16x; Forza/racing calibrated lighter, higher rendered FPS when a game runs light.
 
-Contact / imprint: kuromi@mail.ch · github.com/kuromi-dev
+v1.8: Benchmark-Kalibrierung RT/Path Tracing/Ray Reconstruction, 1%-Low/Drop-Puffer, Konfidenz+Basis, DLSS Ultra Leistung nur manuell (Notfall), Ray Reconstruction optional (Phantom Blade Zero: automatisch mit Path Tracing). / Benchmark calibration for RT/path tracing/Ray Reconstruction, 1% low/drop buffer, confidence+basis, DLSS Ultra Performance manual only (emergency), Ray Reconstruction optional (Phantom Blade Zero: automatic with path tracing).
+v1.8: Benchmark-Datenbank aus YouTube/Benchmarks (38 Anker, 19 Spiele, RTX 5070 bevorzugt; Phantom Blade Zero Video PC Support & Gaming Test mit Presets Low–Ultra, DLAA/DLSS, RT/PT/RR, FG, ShadowPlay-Korrektur), Presets als Fundament für alle Spiele – bestes Preset für PC+Auflösung vorab ausgewählt (bestes Bild + flüssig 45–55 Render-FPS, VRAM-Grenze, FG max. 2x, RR optional), Übertragungsmodell für alle 558 Spiele mit Konfidenz/Basis. / Benchmark database from YouTube/benchmarks (38 anchors, 19 games, RTX 5070 preferred; Phantom Blade Zero video), presets as foundation for all games – best preset for PC+resolution preselected (best image + fluid 45–55 rendered FPS, VRAM limit, FG max 2x, RR optional), transfer model for all 558 games with confidence/basis.
 
-Merksatz: 45–50 Render-FPS = Minimum für 2x Bildgenerierung (Story direkt, kaum Bildfehler); 55–60 = Sweetspot für 3x/4x MFG, unter 55 entkoppelt MFG. Empfehlung bleibt max. 2x, MFG nur optional/manuell. / Rule of thumb: 45-50 rendered FPS = minimum for 2x frame generation; 55-60 = sweet spot for 3x/4x MFG, below 55 MFG decouples. Recommendation max. 2x.
+v1.8: Fundament ab 45 Render-FPS (Zielkorridor 45–55) für hohe Bildqualität mit FG/Raytracing; Merksatz 45–50 Minimum 2x FG, 55–60 Sweetspot 3x/4x MFG, unter 55 entkoppelt – Empfehlung bleibt max. 2x, MFG optional/manuell. / Foundation from 45 rendered FPS (45–55 corridor); rule of thumb as above, recommendation max. 2x.
 
-Tool-Logik v1.11: echter Benchmark-Anker (PCGH/ComputerBase/TechPowerUp/Notebookcheck/GameGPU) -> GPU-Rohleistung als Prozent (RTX 4070=100 %, RTX 5070=116 %) -> Einzel-Regler-Kosten (Optimized Settings, Digital Foundry/Hardware Unboxed/PCGH) -> DLSS Quality 4K +40 % (Band +35 bis +45 %), 2x Frame Generation Faktor 1,70 (Band 1,65-1,75 statt 2,0). Ziel ca. ±3 FPS nur bei nahem Anker, sonst ehrlich ±5-10 FPS mit Konfidenz.
-Tool logic v1.11: real benchmark anchor (PCGH/ComputerBase/TechPowerUp/Notebookcheck/GameGPU) -> raw GPU performance as a percentage (RTX 4070=100%, RTX 5070=116%) -> individual slider costs (optimized settings, Digital Foundry/Hardware Unboxed/PCGH) -> DLSS Quality 4K +40% (band +35 to +45%), 2x frame generation factor 1.70 (band 1.65-1.75 instead of 2.0). Target approx. ±3 FPS only for a close anchor, otherwise honestly ±5-10 FPS with confidence.
+v1.9: Forza/Rennspiele leichter kalibriert (DB v0.8.0, 5 neue Forza-Horizon-6-Anker, gesamt 43 Anker/20 Spiele; RTX 5070 4K Hoch + DLSS Qualität ca. 79-90 Render-FPS statt 46, Empfehlung Epic/Max + DLSS Ausgewogen ca. 58 Render-FPS, nicht an 45-50er-Schmerzgrenze wenn leicht), FPS-Limit = Monitor-Hz minus 6 (144 Hz → 138, G-Sync/FreeSync, Ziel konsistent), Anisotrop immer 16x (praktisch keine Kosten), VRAM-Hinweis Textur/Umgebung eine Stufe herunter bei Nachladerucklern. / v1.9: Forza/racing calibrated lighter (DB v0.8.0, 5 new Forza Horizon 6 anchors, 43 anchors/20 games total; RTX 5070 4K High + DLSS Quality approx. 79-90 rendered FPS instead of 46, recommendation Epic/Max + DLSS Balanced approx. 58 rendered FPS, no clinging to the 45-50 threshold when light), FPS limit = monitor Hz minus 6 (144 Hz → 138, G-Sync/FreeSync, consistent target), anisotropic always 16x (practically no cost), VRAM hint to lower texture/environment one step on streaming stutter.
 
-## v1.12 / DB v1.1.0
-3 Tabellen: `data/tables.json` mit gpu_tier_index (183), game_anchors (97 Anker/35 Spiele), setting_weights. Smart Preset ab Hoch, kostenlose Regler Ultra bei 1,2 GB VRAM-Reserve, teure Regler senken, Puffer max. 5-8 %, DLSS Qualität 1,38 / Ausgewogen 1,55 / FG 2x 1,70, Konsistenz-Check vor PDF, Feedback „Echte FPS melden“ + QR nur lokal. / 3 tables in `data/tables.json`: gpu_tier_index (183), game_anchors (97 anchors/35 games), setting_weights. Smart Preset from High, free sliders Ultra with 1.2 GB VRAM headroom, lower expensive sliders, buffer max. 5-8%, DLSS Quality 1.38 / Balanced 1.55 / FG 2x 1.70, consistency check before PDF, “Report real FPS” feedback + QR local only.
-Kontakt / Contact: kuromi@mail.ch
+v1.12: Korridor 50–60 Render-FPS (min. 50, nicht zu nah an 45; Spiele ohne FG-Unterstützung min. 60, eher mehr), GameGPU (de.gamegpu.com) + Notebookcheck als Benchmark-Quellen (DB v1.1.0, 102 Anker/36 Spiele, aktive Quellenlinks in App + PDF, gegengeprüft), Merksatz-Banner aus der UI entfernt, PDF-Export schön wie Vorschau (Cover, Lila/Pink, FPS groß, Settings sauber als Zeilen mit Wert rechts), Auto-Profil als Standard (passendstes Profil anhand Hardware, schönstes Bild flüssig, Raytracing bevorzugt wenn smooth = deutlich über 60 Anzeige-FPS stabil, auch mit weniger FPS als ohne RT), Bibliothek filtert Registry-/Manifest-Leichen (InstallLocation/EXE, Steam-Manifest + Ordner, Verknüpfungs-Ziel müssen existieren), Ziel-FPS = erkannte Monitor-Hz (FPS-Limit ignoriert, kein hartes 138). / v1.12: 50–60 rendered FPS corridor (min. 50, not too close to 45; games without FG support min. 60, preferably more), GameGPU + Notebookcheck benchmark sources (DB v1.1.0, 102 anchors/36 games, active source links in app + PDF, cross-checked), rule-of-thumb banner removed from UI, PDF export styled like the preview (cover, purple/pink, big FPS, clean setting rows with values on the right), auto profile as default (best-fitting profile for your hardware, best image fluid, ray tracing preferred when smooth = well above 60 displayed FPS and stable, even with fewer FPS than without RT), library filters registry/manifest leftovers (install location/exe, Steam manifest + folder, shortcut target must exist), target FPS = detected monitor Hz (FPS limit ignored, no hard-coded 138).
+
+v1.12 Tool-Logik: Hardware-Rohleistung als Prozent relativ zur RTX 4070 (=100 %, TechPowerUp/ComputerBase-Methodik; RTX 5070 116 % Raster/118 % RT, RTX 5070 Ti 138 %/144 %, RTX 4070 Super 112 %/114 %), echte Spiele-Benchmark-Anker (PCGH/ComputerBase/TechPowerUp/Notebookcheck/GameGPU/YouTube, DB v1.1.0, 102 Anker/36 Spiele), Einzel-Regler-Kosten nach Optimized Settings (Digital Foundry/Hardware Unboxed/PCGH; Beleuchtung/GI/Volumetrics/Schatten/Reflexionen schwer, Texturen v. a. VRAM, Anisotrop/Post vernachlässigbar), DLSS Quality 4K real +40 % (Band +35 bis +45 %), 2x Frame Generation real Faktor 1,70 (Band 1,65-1,75 statt 2,0). Formel Anker -> GPU-Prozentverhältnis -> Reglerkosten; Ziel ca. ±3 FPS nur bei nahem Anker, sonst ehrlich ±5-10 FPS/Modellspanne mit Konfidenz in App/PDF.
+v1.12 tool logic: raw GPU performance as a percentage relative to RTX 4070 (=100%, TechPowerUp/ComputerBase methodology; RTX 5070 116% raster/118% RT, RTX 5070 Ti 138%/144%, RTX 4070 Super 112%/114%), real game benchmark anchors (PCGH/ComputerBase/TechPowerUp/Notebookcheck/GameGPU/YouTube, DB v1.1.0, 102 anchors/36 games), individual slider costs following optimized settings (Digital Foundry/Hardware Unboxed/PCGH; lighting/GI/volumetrics/shadows/reflections heavy, textures mainly VRAM, anisotropic/post negligible), DLSS Quality 4K real +40% (band +35 to +45%), 2x frame generation real factor 1.70 (band 1.65-1.75 instead of 2.0). Formula anchor -> GPU percentage ratio -> slider costs; target approx. ±3 FPS only for a close anchor, otherwise honestly ±5-10 FPS/model range with confidence in app/PDF.
+
+v1.12: Optimized Settings statt pauschal Mittel – Hoch-Basis (v1.10) behalten, Texturen/Modelle/Effekte höchste Stufe (praktisch keine FPS-Kosten, Texturen v. a. VRAM), Volumen-Effekte/Nebel Niedrig, NPC-/Menschen-Dichte Mittel (CPU, z. B. Ryzen 5 5600 in Städten), DLSS Ausgewogen/Qualität statt Leistung wo möglich. Modus-Name nennt immer das echte Preset (kein Widerspruch Hohe Qualität vs. Mittel; Mittel heißt ehrlich Ausgewogene Qualität). Mehr echte Benchmark-Anker (DB v1.1.0, 102 Anker/36 Spiele, u. a. Red Dead Redemption 2, Ghost of Tsushima, F1 25, Borderlands 4), Konfidenz/Abweichung transparent in App/PDF. / v1.12: optimized settings instead of blanket Medium – keep the High base (v1.10), textures/models/effects at the highest step (practically no FPS cost, textures mainly VRAM), volumetrics/fog Low, NPC/crowd density Medium (CPU, e.g. Ryzen 5 5600 in cities), DLSS Balanced/Quality instead of Performance where possible. Mode name always states the real preset (no High quality vs. Medium contradiction; Medium is honestly called Balanced quality). More real benchmark anchors (DB v1.1.0, 102 anchors/36 games, incl. Red Dead Redemption 2, Ghost of Tsushima, F1 25, Borderlands 4), confidence/deviation transparent in app/PDF.
+Architektur v1.12: 3 Tabellen gpu_tier_index (183 GPUs), game_anchors (102 Anker/36 Spiele), setting_weights (Regler-Gewichte, kostenlose Regler markiert). Smart Preset ab Hoch: kostenlose Regler Ultra solange 1,2 GB VRAM-Reserve bleibt, teure Regler (Volumen/Nebel, Schatten-Details, Spiegel) senken, NPC-Dichte Mittel. Sicherheits-Puffer max. 5-8 %. DLSS Qualität Faktor 1,38, Ausgewogen 1,55, Bildgenerierung 2x Faktor 1,70. Konsistenz-Check Modus/Preset/Vergleich vor PDF. / Architecture v1.12: 3 tables gpu_tier_index (183 GPUs), game_anchors (102 anchors/36 games), setting_weights (slider weights, free sliders marked). Smart Preset from High: free sliders Ultra while 1.2 GB VRAM headroom remains, lower expensive sliders (volumetrics/fog, shadow detail, mirrors), NPC density Medium. Safety buffer max. 5-8%. DLSS Quality factor 1.38, Balanced 1.55, frame generation 2x factor 1.70. Consistency check of mode/preset/comparison before PDF.
+
+v1.15: Niedrig-Preset repariert – Qualitäts-/Auto-/Raytracing-Modi nie pauschal Niedrig, wenn Hoch-Smart möglich ist (Auto 72→4, Qualität 56→5, Raytracing 50→4 Niedrig von 558 Spielen, RTX 5070 4K; Rest echte Notfälle mit Warnung). „Mehr FPS“ bleibt bewusst niedrig. / v1.15: Low preset fixed – quality/auto/ray-tracing modes never blanket Low when a High smart preset is possible (auto 72→4, quality 56→5, ray tracing 50→4 Low of 558 games, RTX 5070 4K; remainder genuine emergencies with warning). “More FPS” stays deliberately low.
+
+v1.15: Mindestframes um 50 halten, nie unter 45 – teure Regler/DLSS-Stufe reduzieren statt FPS absenken, Bildgenerierung dazuschalten für flüssige Anzeige. Kein Hoch-Smart mit 36-44 Render-FPS mehr, wenn eine flüssige Alternative existiert. / v1.15: minimum frames around 50, never below 45 – reduce expensive sliders/DLSS step instead of lowering FPS, add frame generation for fluid display. No more High-smart at 36-44 rendered FPS when a fluid alternative exists.
+
+v1.15: Resolution Multiplier für alle Spiele – 1080p Basis x1,0, 1440p x0,72, 4K x0,44 (statt zu steiler alter Faktoren, 1080p Ultra war fast gleich 4K Smart). Darauf Smart-Preset x1,15, DLSS Qualität x1,38 / Ausgewogen x1,55 / Leistung x1,75, Bildgenerierung 2x Anzeige x1,70. Gemessene Benchmark-Anker (102 Anker/36 Spiele, Quellen-Priorität: YouTube-Grundsteine GeraltBenchmarks (youtube.com/@GeraltBenchmarks), PC Support & Gaming Test, Zwormz Gaming; YouTube/Benchmark [Spiel]+[GPU] 4K FPS, Digital Foundry Optimized Settings, PCGH/TechPowerUp/ComputerBase, GameGPU/Notebookcheck) sind die Basis und dominieren das Modell stärker; VRAM wird nicht mehr doppelt gezählt. QR-Code und „Echte FPS melden“-Button entfernt. / v1.15: resolution multiplier for all games – 1080p base x1.0, 1440p x0.72, 4K x0.44 (instead of the too-steep old factors; 1080p Ultra was almost equal to 4K smart). On top smart preset x1.15, DLSS Quality x1.38 / Balanced x1.55 / Performance x1.75, 2x frame generation display x1.70. Measured benchmark anchors (102 anchors/36 games, source priority: YouTube foundations GeraltBenchmarks (youtube.com/@GeraltBenchmarks), PC Support & Gaming Test, Zwormz Gaming; YouTube/benchmark [game]+[GPU] 4K FPS, Digital Foundry optimized settings, PCGH/TechPowerUp/ComputerBase, GameGPU/Notebookcheck) are the basis and dominate the model more strongly; VRAM is no longer double-counted. QR code and “Report real FPS” button removed.
