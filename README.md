@@ -1,4 +1,4 @@
-# Kuromi Settings v1.19
+# Kuromi Settings v1.20
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.5.0 eingebettet (398 Benchmark-Anker/109 Spiele, inkl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 559 Spiele);
+Datenbank v1.6.0 eingebettet (398 Benchmark-Anker/109 Spiele, inkl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus mit Quellenlinks in App/PDF) (183 GPUs, 189 CPUs, 559 Spiele);
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.19` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.20` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,7 +45,7 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.5.0 embedded (398 benchmark anchors/109 games, incl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus with source links in app/PDF) (183 GPUs, 189 CPUs, 559 games); online
+Database v1.6.0 embedded (398 benchmark anchors/109 games, incl. GameGPU + Notebookcheck + TechPowerUp + ComputerBase + GamersNexus with source links in app/PDF) (183 GPUs, 189 CPUs, 559 games); online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
@@ -81,3 +81,4 @@ v1.18: Weitere 84 gemessene Anker (DB v1.5.0, 398 Anker/109 Spiele): TechSpot/Ha
 Zusätzlich Notebookcheck/TechPowerUp/ComputerBase/GameGPU: Pragmata, Ratchet & Clank: Rift Apart, Dead Island 2, Atomfall, Nioh 3 und Dying Light: The Beast High nativ. / Additionally Notebookcheck/TechPowerUp/ComputerBase/GameGPU: Pragmata, Ratchet & Clank: Rift Apart, Dead Island 2, Atomfall, Nioh 3 and Dying Light: The Beast High native.
 
 v1.19: DLSS aktiv => klassisches Anti-Aliasing (MSAA/TAA/FXAA/SMAA, inkl. Reflexions-MSAA) aus bzw. niedrigste DLSS-Standardstufe, nie MSAA 4x zusätzlich zu DLSS. Crimson-Desert-PDF korrigiert (vorher MSAA 4x trotz DLSS Qualität). Manuelles MSAA/TAA unter DLSS bleibt möglich, warnt aber. / v1.19: DLSS active => classic anti-aliasing (MSAA/TAA/FXAA/SMAA, incl. reflection MSAA) off / lowest DLSS-default step, never MSAA 4x on top of DLSS. Crimson Desert PDF fixed (previously MSAA 4x despite DLSS Quality). Manual MSAA/TAA under DLSS stays possible but warns.
+v1.20: Ehrliche Konfidenz (Score aus Anker-Konfidenz/Quellenqualität/Nähe/CPU-Abstand/Streuung; hoch nur bei nahem konfliktfreiem Anker, Crimson Desert mittel statt hoch, ±8 statt ±5), Konflikt-Anzeige (gleiche Kombination >25 % auseinander, z. B. Cyberpunk 69 vs. 110 FPS, Warnung + Konfidenz-Deckel + breitere Spanne), 1%-Low/VRAM als gemessen nur mit Ankerwert sonst geschätzt, spielgenaue Settings (Crimson Desert echtes Menü: Cinematic, Model/Texture/Shadow/Lighting/Reflection Quality, Advanced Weather, Foliage Density, Volumetric Fog, Simulation, Blur Intensity – kein GTAO/MSAA; generische Regler als allgemeine Tipps gekennzeichnet, verifizierte Spielmenü-Einträge gezählt). DB v1.6.0. / v1.20: honest confidence (score from anchor confidence/source quality/proximity/CPU gap/spread; high only for a close conflict-free anchor, Crimson Desert medium not high, ±8 not ±5), conflict display (same combination >25% apart, e.g. Cyberpunk 69 vs 110 FPS, warning + confidence cap + wider range), 1% low/VRAM labelled measured only with an anchor value, otherwise estimated, game-accurate settings (Crimson Desert real menu, no GTAO/MSAA; generic sliders labelled general tips, verified entries counted). DB v1.6.0.
