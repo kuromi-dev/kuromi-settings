@@ -1,0 +1,2659 @@
+{
+  "database": "Kuromi Settings DB",
+  "version": "0.2.1",
+  "updated": "2026-12-28",
+  "license_note": "Original curated model data for Kuromi projects. Verify feature support per game patch/driver. No third-party benchmark tables copied.",
+  "reference": {
+    "gpu_index": "GeForce RTX 4070 = 100",
+    "cpu_index": "AMD Ryzen 5 5600 = 100",
+    "game_base": "1440p High native, RT off, RTX 4070, CPU index 120"
+  },
+  "items": [
+    {
+      "id": "intel-core-i5-8400",
+      "name": "Intel Core i5-8400",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 62,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-8400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9400f",
+      "name": "Intel Core i5-9400F",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 70,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-9400F"
+      ]
+    },
+    {
+      "id": "intel-core-i7-8700k",
+      "name": "Intel Core i7-8700K",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 74,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-8700K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-9700k",
+      "name": "Intel Core i7-9700K",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 8,
+      "gaming_index": 80,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-9700K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-9900k",
+      "name": "Intel Core i9-9900K",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 86,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-9900K"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10400f",
+      "name": "Intel Core i5-10400F",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 78,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-10400F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10600k",
+      "name": "Intel Core i5-10600K",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 84,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-10600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-10700k",
+      "name": "Intel Core i7-10700K",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 88,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-10700K"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11400f",
+      "name": "Intel Core i5-11400F",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 85,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-11400F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11600k",
+      "name": "Intel Core i5-11600K",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-11600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-11700k",
+      "name": "Intel Core i7-11700K",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 94,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-11700K"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12400f",
+      "name": "Intel Core i5-12400F",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 102,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-12400F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12600k",
+      "name": "Intel Core i5-12600K",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 16,
+      "gaming_index": 112,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-12600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700k",
+      "name": "Intel Core i7-12700K",
+      "vendor": "Intel",
+      "cores": 12,
+      "threads": 20,
+      "gaming_index": 118,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-12700K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900k",
+      "name": "Intel Core i9-12900K",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 122,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-12900K"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13400f",
+      "name": "Intel Core i5-13400F",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 16,
+      "gaming_index": 108,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-13400F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13600k",
+      "name": "Intel Core i5-13600K",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 124,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-13600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700k",
+      "name": "Intel Core i7-13700K",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-13700K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900k",
+      "name": "Intel Core i9-13900K",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 134,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-13900K"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14400f",
+      "name": "Intel Core i5-14400F",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 16,
+      "gaming_index": 110,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-14400F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14600k",
+      "name": "Intel Core i5-14600K",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 128,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-14600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "name": "Intel Core i7-14700K",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 28,
+      "gaming_index": 134,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-14700K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "name": "Intel Core i9-14900K",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 138,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-14900K"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-245k",
+      "name": "Intel Core Ultra 5 245K",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 14,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 5 245K"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265k",
+      "name": "Intel Core Ultra 7 265K",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 20,
+      "gaming_index": 138,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 7 265K"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285k",
+      "name": "Intel Core Ultra 9 285K",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 24,
+      "gaming_index": 142,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 9 285K"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-2600",
+      "name": "AMD Ryzen 5 2600",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 66,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 2600"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-3600",
+      "name": "AMD Ryzen 5 3600",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 82,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 3600"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-3700x",
+      "name": "AMD Ryzen 7 3700X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 88,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 3700X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-3900x",
+      "name": "AMD Ryzen 9 3900X",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 3900X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "name": "AMD Ryzen 5 5600",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 100,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 5600"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600x",
+      "name": "AMD Ryzen 5 5600X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 103,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 5600X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "name": "AMD Ryzen 7 5700X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 108,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 5700X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5800x",
+      "name": "AMD Ryzen 7 5800X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 112,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 5800X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700x3d",
+      "name": "AMD Ryzen 7 5700X3D",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 122,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 5700X3D"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5800x3d",
+      "name": "AMD Ryzen 7 5800X3D",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 128,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 5800X3D"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-5900x",
+      "name": "AMD Ryzen 9 5900X",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 115,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 5900X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-5950x",
+      "name": "AMD Ryzen 9 5950X",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 116,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 5950X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7500f",
+      "name": "AMD Ryzen 5 7500F",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 118,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 7500F"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7600",
+      "name": "AMD Ryzen 5 7600",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 122,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 7600"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7600x",
+      "name": "AMD Ryzen 5 7600X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 126,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 7600X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "name": "AMD Ryzen 7 7700X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 7700X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 145,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 7800X3D"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7900x",
+      "name": "AMD Ryzen 9 7900X",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 134,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 7900X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7950x",
+      "name": "AMD Ryzen 9 7950X",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 136,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 7950X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7950x3d",
+      "name": "AMD Ryzen 9 7950X3D",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 146,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 7950X3D"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-9600x",
+      "name": "AMD Ryzen 5 9600X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 132,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 9600X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-9700x",
+      "name": "AMD Ryzen 7 9700X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 138,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 9700X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-9800x3d",
+      "name": "AMD Ryzen 7 9800X3D",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 160,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 9800X3D"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9900x",
+      "name": "AMD Ryzen 9 9900X",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 142,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 9900X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9950x",
+      "name": "AMD Ryzen 9 9950X",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 145,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 9950X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9950x3d",
+      "name": "AMD Ryzen 9 9950X3D",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 158,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 9950X3D"
+      ]
+    },
+    {
+      "id": "intel-core-i3-6100",
+      "name": "Intel Core i3-6100",
+      "vendor": "Intel",
+      "cores": 2,
+      "threads": 4,
+      "gaming_index": 38,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-6100"
+      ]
+    },
+    {
+      "id": "intel-core-i3-6300",
+      "name": "Intel Core i3-6300",
+      "vendor": "Intel",
+      "cores": 2,
+      "threads": 4,
+      "gaming_index": 40,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-6300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-6400",
+      "name": "Intel Core i5-6400",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 48,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-6400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-6500",
+      "name": "Intel Core i5-6500",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 51,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-6500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-6600",
+      "name": "Intel Core i5-6600",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 53,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-6600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-6600k",
+      "name": "Intel Core i5-6600K",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 56,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-6600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-6700",
+      "name": "Intel Core i7-6700",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 58,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-6700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-6700k",
+      "name": "Intel Core i7-6700K",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 61,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-6700K"
+      ]
+    },
+    {
+      "id": "intel-core-i3-7100",
+      "name": "Intel Core i3-7100",
+      "vendor": "Intel",
+      "cores": 2,
+      "threads": 4,
+      "gaming_index": 42,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-7100"
+      ]
+    },
+    {
+      "id": "intel-core-i3-7300",
+      "name": "Intel Core i3-7300",
+      "vendor": "Intel",
+      "cores": 2,
+      "threads": 4,
+      "gaming_index": 44,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-7300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-7400",
+      "name": "Intel Core i5-7400",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 52,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-7400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-7500",
+      "name": "Intel Core i5-7500",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 55,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-7500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-7600",
+      "name": "Intel Core i5-7600",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 57,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-7600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-7600k",
+      "name": "Intel Core i5-7600K",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 60,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-7600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-7700",
+      "name": "Intel Core i7-7700",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 62,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-7700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-7700k",
+      "name": "Intel Core i7-7700K",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 65,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-7700K"
+      ]
+    },
+    {
+      "id": "intel-core-i3-8100",
+      "name": "Intel Core i3-8100",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 52,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-8100"
+      ]
+    },
+    {
+      "id": "intel-core-i3-8300",
+      "name": "Intel Core i3-8300",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 55,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-8300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-8500",
+      "name": "Intel Core i5-8500",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 65,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-8500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-8600",
+      "name": "Intel Core i5-8600",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 67,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-8600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-8600k",
+      "name": "Intel Core i5-8600K",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 70,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-8600K"
+      ]
+    },
+    {
+      "id": "intel-core-i7-8700",
+      "name": "Intel Core i7-8700",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 71,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-8700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-8086k",
+      "name": "Intel Core i7-8086K",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 76,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-8086K"
+      ]
+    },
+    {
+      "id": "intel-core-i3-9100f",
+      "name": "Intel Core i3-9100F",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 56,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-9100F"
+      ]
+    },
+    {
+      "id": "intel-core-i3-9300",
+      "name": "Intel Core i3-9300",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 58,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-9300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9500",
+      "name": "Intel Core i5-9500",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 68,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-9500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9500f",
+      "name": "Intel Core i5-9500F",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 68,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-9500F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9600",
+      "name": "Intel Core i5-9600",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 71,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-9600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9600k",
+      "name": "Intel Core i5-9600K",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 74,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-9600K"
+      ]
+    },
+    {
+      "id": "intel-core-i5-9600kf",
+      "name": "Intel Core i5-9600KF",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 74,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-9600KF"
+      ]
+    },
+    {
+      "id": "intel-core-i7-9700",
+      "name": "Intel Core i7-9700",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 8,
+      "gaming_index": 78,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-9700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-9700f",
+      "name": "Intel Core i7-9700F",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 8,
+      "gaming_index": 78,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-9700F"
+      ]
+    },
+    {
+      "id": "intel-core-i9-9900",
+      "name": "Intel Core i9-9900",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 83,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-9900"
+      ]
+    },
+    {
+      "id": "intel-core-i9-9900kf",
+      "name": "Intel Core i9-9900KF",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 86,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-9900KF"
+      ]
+    },
+    {
+      "id": "intel-core-i3-10100f",
+      "name": "Intel Core i3-10100F",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 62,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-10100F"
+      ]
+    },
+    {
+      "id": "intel-core-i3-10300",
+      "name": "Intel Core i3-10300",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 65,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-10300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10400",
+      "name": "Intel Core i5-10400",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 78,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-10400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10500",
+      "name": "Intel Core i5-10500",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 80,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-10500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10600",
+      "name": "Intel Core i5-10600",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 82,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-10600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-10600kf",
+      "name": "Intel Core i5-10600KF",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 84,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-10600KF"
+      ]
+    },
+    {
+      "id": "intel-core-i7-10700",
+      "name": "Intel Core i7-10700",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 86,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-10700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-10700f",
+      "name": "Intel Core i7-10700F",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 86,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-10700F"
+      ]
+    },
+    {
+      "id": "intel-core-i7-10700kf",
+      "name": "Intel Core i7-10700KF",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 88,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-10700KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-10850k",
+      "name": "Intel Core i9-10850K",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 20,
+      "gaming_index": 92,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-10850K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-10900",
+      "name": "Intel Core i9-10900",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 20,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-10900"
+      ]
+    },
+    {
+      "id": "intel-core-i9-10900k",
+      "name": "Intel Core i9-10900K",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 20,
+      "gaming_index": 94,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-10900K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-10900kf",
+      "name": "Intel Core i9-10900KF",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 20,
+      "gaming_index": 94,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-10900KF"
+      ]
+    },
+    {
+      "id": "intel-core-i3-11100",
+      "name": "Intel Core i3-11100",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 68,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-11100"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11400",
+      "name": "Intel Core i5-11400",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 85,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-11400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11500",
+      "name": "Intel Core i5-11500",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 87,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-11500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11600",
+      "name": "Intel Core i5-11600",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 89,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-11600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-11600kf",
+      "name": "Intel Core i5-11600KF",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-11600KF"
+      ]
+    },
+    {
+      "id": "intel-core-i7-11700",
+      "name": "Intel Core i7-11700",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 92,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-11700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-11700f",
+      "name": "Intel Core i7-11700F",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 92,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-11700F"
+      ]
+    },
+    {
+      "id": "intel-core-i7-11700kf",
+      "name": "Intel Core i7-11700KF",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 94,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-11700KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-11900",
+      "name": "Intel Core i9-11900",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 95,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-11900"
+      ]
+    },
+    {
+      "id": "intel-core-i9-11900k",
+      "name": "Intel Core i9-11900K",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 98,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-11900K"
+      ]
+    },
+    {
+      "id": "intel-core-i9-11900kf",
+      "name": "Intel Core i9-11900KF",
+      "vendor": "Intel",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 98,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-11900KF"
+      ]
+    },
+    {
+      "id": "intel-core-i3-12100f",
+      "name": "Intel Core i3-12100F",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 82,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-12100F"
+      ]
+    },
+    {
+      "id": "intel-core-i3-12300",
+      "name": "Intel Core i3-12300",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 85,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-12300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12400",
+      "name": "Intel Core i5-12400",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 102,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-12400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12500",
+      "name": "Intel Core i5-12500",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 104,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-12500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12600",
+      "name": "Intel Core i5-12600",
+      "vendor": "Intel",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 106,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-12600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12600kf",
+      "name": "Intel Core i5-12600KF",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 16,
+      "gaming_index": 112,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-12600KF"
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700",
+      "name": "Intel Core i7-12700",
+      "vendor": "Intel",
+      "cores": 12,
+      "threads": 20,
+      "gaming_index": 114,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-12700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700f",
+      "name": "Intel Core i7-12700F",
+      "vendor": "Intel",
+      "cores": 12,
+      "threads": 20,
+      "gaming_index": 114,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-12700F"
+      ]
+    },
+    {
+      "id": "intel-core-i7-12700kf",
+      "name": "Intel Core i7-12700KF",
+      "vendor": "Intel",
+      "cores": 12,
+      "threads": 20,
+      "gaming_index": 118,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-12700KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900",
+      "name": "Intel Core i9-12900",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 119,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-12900"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900f",
+      "name": "Intel Core i9-12900F",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 119,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-12900F"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900kf",
+      "name": "Intel Core i9-12900KF",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 122,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-12900KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-12900ks",
+      "name": "Intel Core i9-12900KS",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 125,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-12900KS"
+      ]
+    },
+    {
+      "id": "intel-core-i3-13100f",
+      "name": "Intel Core i3-13100F",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 88,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-13100F"
+      ]
+    },
+    {
+      "id": "intel-core-i3-13300",
+      "name": "Intel Core i3-13300",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-13300"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13400",
+      "name": "Intel Core i5-13400",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 16,
+      "gaming_index": 108,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-13400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13500",
+      "name": "Intel Core i5-13500",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 114,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-13500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13600",
+      "name": "Intel Core i5-13600",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 117,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-13600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13600kf",
+      "name": "Intel Core i5-13600KF",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 124,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-13600KF"
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700",
+      "name": "Intel Core i7-13700",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 126,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-13700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700f",
+      "name": "Intel Core i7-13700F",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 126,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-13700F"
+      ]
+    },
+    {
+      "id": "intel-core-i7-13700kf",
+      "name": "Intel Core i7-13700KF",
+      "vendor": "Intel",
+      "cores": 16,
+      "threads": 24,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-13700KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900",
+      "name": "Intel Core i9-13900",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 131,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-13900"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900f",
+      "name": "Intel Core i9-13900F",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 131,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-13900F"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900kf",
+      "name": "Intel Core i9-13900KF",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 134,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-13900KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-13900ks",
+      "name": "Intel Core i9-13900KS",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 137,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-13900KS"
+      ]
+    },
+    {
+      "id": "intel-core-i3-14100f",
+      "name": "Intel Core i3-14100F",
+      "vendor": "Intel",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i3-14100F"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14400",
+      "name": "Intel Core i5-14400",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 16,
+      "gaming_index": 110,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-14400"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14500",
+      "name": "Intel Core i5-14500",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 116,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-14500"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14600",
+      "name": "Intel Core i5-14600",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 119,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-14600"
+      ]
+    },
+    {
+      "id": "intel-core-i5-14600kf",
+      "name": "Intel Core i5-14600KF",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 20,
+      "gaming_index": 128,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i5-14600KF"
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700",
+      "name": "Intel Core i7-14700",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 28,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-14700"
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700f",
+      "name": "Intel Core i7-14700F",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 28,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-14700F"
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700kf",
+      "name": "Intel Core i7-14700KF",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 28,
+      "gaming_index": 134,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i7-14700KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900",
+      "name": "Intel Core i9-14900",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 135,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-14900"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900f",
+      "name": "Intel Core i9-14900F",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 135,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-14900F"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900kf",
+      "name": "Intel Core i9-14900KF",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 138,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-14900KF"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900ks",
+      "name": "Intel Core i9-14900KS",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 32,
+      "gaming_index": 141,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core i9-14900KS"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-225",
+      "name": "Intel Core Ultra 5 225",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 10,
+      "gaming_index": 118,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 5 225"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-225f",
+      "name": "Intel Core Ultra 5 225F",
+      "vendor": "Intel",
+      "cores": 10,
+      "threads": 10,
+      "gaming_index": 118,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 5 225F"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-235",
+      "name": "Intel Core Ultra 5 235",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 14,
+      "gaming_index": 124,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 5 235"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-245",
+      "name": "Intel Core Ultra 5 245",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 14,
+      "gaming_index": 127,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 5 245"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-245kf",
+      "name": "Intel Core Ultra 5 245KF",
+      "vendor": "Intel",
+      "cores": 14,
+      "threads": 14,
+      "gaming_index": 130,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 5 245KF"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265",
+      "name": "Intel Core Ultra 7 265",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 20,
+      "gaming_index": 135,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 7 265"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265f",
+      "name": "Intel Core Ultra 7 265F",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 20,
+      "gaming_index": 135,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 7 265F"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265kf",
+      "name": "Intel Core Ultra 7 265KF",
+      "vendor": "Intel",
+      "cores": 20,
+      "threads": 20,
+      "gaming_index": 138,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 7 265KF"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285",
+      "name": "Intel Core Ultra 9 285",
+      "vendor": "Intel",
+      "cores": 24,
+      "threads": 24,
+      "gaming_index": 139,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Core Ultra 9 285"
+      ]
+    },
+    {
+      "id": "amd-ryzen-3-1200",
+      "name": "AMD Ryzen 3 1200",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 42,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 3 1200"
+      ]
+    },
+    {
+      "id": "amd-ryzen-3-1300x",
+      "name": "AMD Ryzen 3 1300X",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 45,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 3 1300X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-1400",
+      "name": "AMD Ryzen 5 1400",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 48,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 1400"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-1500x",
+      "name": "AMD Ryzen 5 1500X",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 50,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 1500X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-1600",
+      "name": "AMD Ryzen 5 1600",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 54,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 1600"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-1600x",
+      "name": "AMD Ryzen 5 1600X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 56,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 1600X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-1700",
+      "name": "AMD Ryzen 7 1700",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 58,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 1700"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-1700x",
+      "name": "AMD Ryzen 7 1700X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 60,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 1700X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-1800x",
+      "name": "AMD Ryzen 7 1800X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 62,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 1800X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-3-2200g",
+      "name": "AMD Ryzen 3 2200G",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 4,
+      "gaming_index": 46,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 3 2200G"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-2400g",
+      "name": "AMD Ryzen 5 2400G",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 52,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 2400G"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-2600x",
+      "name": "AMD Ryzen 5 2600X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 69,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 2600X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-2700",
+      "name": "AMD Ryzen 7 2700",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 68,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 2700"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-2700x",
+      "name": "AMD Ryzen 7 2700X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 72,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 2700X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-3-3100",
+      "name": "AMD Ryzen 3 3100",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 68,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 3 3100"
+      ]
+    },
+    {
+      "id": "amd-ryzen-3-3300x",
+      "name": "AMD Ryzen 3 3300X",
+      "vendor": "AMD",
+      "cores": 4,
+      "threads": 8,
+      "gaming_index": 74,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 3 3300X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-3500x",
+      "name": "AMD Ryzen 5 3500X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 6,
+      "gaming_index": 76,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 3500X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-3600x",
+      "name": "AMD Ryzen 5 3600X",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 84,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 3600X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-3600xt",
+      "name": "AMD Ryzen 5 3600XT",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 86,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 3600XT"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-3800x",
+      "name": "AMD Ryzen 7 3800X",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 3800X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-3800xt",
+      "name": "AMD Ryzen 7 3800XT",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 92,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 3800XT"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-3900xt",
+      "name": "AMD Ryzen 9 3900XT",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 92,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 3900XT"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-3950x",
+      "name": "AMD Ryzen 9 3950X",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 93,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 3950X"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "name": "AMD Ryzen 5 5500",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 92,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 5500"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600g",
+      "name": "AMD Ryzen 5 5600G",
+      "vendor": "AMD",
+      "cores": 6,
+      "threads": 12,
+      "gaming_index": 90,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 5 5600G"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700g",
+      "name": "AMD Ryzen 7 5700G",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 98,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 5700G"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5800xt",
+      "name": "AMD Ryzen 7 5800XT",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 113,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 5800XT"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-5900xt",
+      "name": "AMD Ryzen 9 5900XT",
+      "vendor": "AMD",
+      "cores": 16,
+      "threads": 32,
+      "gaming_index": 114,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 5900XT"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7700",
+      "name": "AMD Ryzen 7 7700",
+      "vendor": "AMD",
+      "cores": 8,
+      "threads": 16,
+      "gaming_index": 127,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 7 7700"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7900",
+      "name": "AMD Ryzen 9 7900",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 131,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": false,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 7900"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7900x3d",
+      "name": "AMD Ryzen 9 7900X3D",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 140,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 7900X3D"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9900x3d",
+      "name": "AMD Ryzen 9 9900X3D",
+      "vendor": "AMD",
+      "cores": 12,
+      "threads": 24,
+      "gaming_index": 150,
+      "reference": "AMD Ryzen 5 5600 = 100 (rounded Kuromi estimate)",
+      "x3d": true,
+      "confidence": "medium",
+      "aliases": [
+        "Ryzen 9 9900X3D"
+      ]
+    }
+  ]
+}
