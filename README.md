@@ -1,4 +1,4 @@
-# Kuromi Settings v1.35
+# Kuromi Settings v1.36 Test (Accuracy TEST-BUILD, v1.35 bleibt Referenz)
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.36 Test (Accuracy, TEST-BUILD): Benchmark-Gewichtung zusätzlich Quellenqualität/Konfidenz/unabhängige Messungen/Streuung, ±3 FPS nur bei hoher Qualität ohne Konflikt, 1%-Low konsistent, Konfliktgruppen CPU+Ray Reconstruction, Backtesting Leave-one-out 348 Anker (Bericht im Paket). / v1.36 Test (Accuracy, TEST BUILD): benchmark weighting also source quality/confidence/independent measurements/spread, ±3 FPS only high quality without conflict, consistent 1% low, conflict groups CPU+ray reconstruction, leave-one-out backtesting over 348 anchors (report in package).
 
 v1.35: Bugfix Individual-Preset-Solver Prioritäts-Weiche: Auto (Bestes Preset) wird zuerst geprüft – erreicht es deine Wunsch-FPS bzw. Wunsch-Render-FPS, werden seine Einstellungen 1:1 übernommen, statt sie neu zusammenzubauen. DLSS wird nie gesenkt, nur um Smart-Preset-Optimierungen (Volumen-Nebel/Wolken Niedrig, Kontaktschatten Aus) wieder hochzudrehen. Braucht es noch mehr FPS, bleiben die Smart-Regler immer aktiv und andere Regler (Schatten, Beleuchtung, Reflexionen) werden gesenkt, bevor DLSS von Qualität auf Ausgewogen geht. / v1.35: Bug fix Individual preset solver priority gate: Auto (best preset) is checked first – if it reaches your desired FPS / desired render FPS, its settings are adopted 1:1 instead of being rebuilt. DLSS is never lowered just to raise smart-preset optimizations back up (volumetric fog/clouds Low, contact shadows Off). If more FPS are still needed, the smart sliders always stay active and other sliders (shadows, lighting, reflections) are lowered before DLSS goes from Quality to Balanced.
 
