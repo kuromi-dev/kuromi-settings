@@ -1,4 +1,4 @@
-# Kuromi Settings v1.33
+# Kuromi Settings v1.34
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.34: Textur-Deckel passt jetzt zum VRAM deiner Grafikkarte und gilt in allen Modi, auch Individuell Wunsch-Render-FPS: 8 GB höchstens Hoch (Mittel, wenn die Reserve es verlangt), 12 GB höchstens Hoch/Sehr hoch und nie Kinoreif/Cinematic/Supreme bzw. die höchste Stufe des Spiels, 16 GB und mehr darf höher, wenn mindestens 1,0 GB VRAM-Reserve bleibt (12 GB: sicher unter 11,0 GB). PDF: Vergleichstabelle Seite 1 ohne doppelten Individual-Titel („Individuell (60 Render-FPS) · 4K · Basis: Hoch (Smart Preset)“) und kompaktes Layout bei aktivem Individual, letzte Zeile Niedrige Latenz/Reflex auf Seite 4 statt fast leerer Seite 5. / v1.34: texture ceiling now matches your graphics card's VRAM and applies in every mode, including Individual desired render FPS: 8 GB at most High (Medium if the reserve requires it), 12 GB at most High/Very high and never Cinematic/Supreme or the game's highest step, 16 GB and above may go higher while at least 1.0 GB VRAM reserve remains (12 GB: safely below 11.0 GB). PDF: page-1 comparison table without duplicated Individual title (“Individual (60 render FPS) · 4K · Basis: High (Smart Preset)”) and compact layout with active Individual, last row Low latency/Reflex on page 4 instead of a near-empty page 5.
 
 v1.8: Benchmark-Kalibrierung RT/Path Tracing/Ray Reconstruction, 1%-Low/Drop-Puffer, Konfidenz+Basis, DLSS Ultra Leistung nur manuell (Notfall), Ray Reconstruction optional (Phantom Blade Zero: automatisch mit Path Tracing). / Benchmark calibration for RT/path tracing/Ray Reconstruction, 1% low/drop buffer, confidence+basis, DLSS Ultra Performance manual only (emergency), Ray Reconstruction optional (Phantom Blade Zero: automatic with path tracing).
 v1.8: Benchmark-Datenbank aus YouTube/Benchmarks (38 Anker, 19 Spiele, RTX 5070 bevorzugt; Phantom Blade Zero Video PC Support & Gaming Test mit Presets Low–Ultra, DLAA/DLSS, RT/PT/RR, FG, ShadowPlay-Korrektur), Presets als Fundament für alle Spiele – bestes Preset für PC+Auflösung vorab ausgewählt (bestes Bild + flüssig 45–55 Render-FPS, VRAM-Grenze, FG max. 2x, RR optional), Übertragungsmodell für alle 558 Spiele mit Konfidenz/Basis. / Benchmark database from YouTube/benchmarks (38 anchors, 19 games, RTX 5070 preferred; Phantom Blade Zero video), presets as foundation for all games – best preset for PC+resolution preselected (best image + fluid 45–55 rendered FPS, VRAM limit, FG max 2x, RR optional), transfer model for all 558 games with confidence/basis.
