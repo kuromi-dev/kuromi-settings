@@ -1,4 +1,4 @@
-# Kuromi Settings v1.37
+# Kuromi Settings v1.38
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.37` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.38` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -53,6 +53,7 @@ CPU practically zero.
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
 
+v1.38: Konservative Kalibrierung (Diminishing Returns max. 70 % je weiterem Regler, DLSS Performance-Anker -> Balanced -13,5 %, Konfidenz niedrig ohne exakten Match -10 %), UE-1%-Low max. 70-75 % Render-FPS, nie „gemessen“ für Schätzwerte, UE5-Fresser (RT/PT 4K/12 GB aus, Volumetrics Niedrig, Haar früh senken), PDF-Änderungsprotokoll nur Individuell mit Ausgangsbasis, exakt 4 Seiten. / v1.38: conservative calibration (diminishing returns max. 70% per additional slider, DLSS Performance anchor -> Balanced -13.5%, low confidence without exact match -10%), UE 1% low capped at 70-75% of rendered FPS, never “measured” for estimates, UE5 hotspots (RT/PT off at 4K/12 GB, volumetrics Low, hair lowered early), PDF change log only for Individual with chosen base, exactly 4 pages.
 v1.37: PDF-Konsistenzprüfung (alle FPS/Karten vor Export aus demselben Berechnungszustand neu bezogen, keine veralteten/widersprüchlichen Preset-Daten), Benchmark-Kalibrierung (gleiche GPU/Auflösung/DLSS-Modus/Preset/CPU/Spielbereich höher gewichtet, DLSS Performance wird nicht unkritisch auf Balanced übertragen), separater 1%-Low-Sicherheitscheck (Hinweis auf mögliche Ruckler nur bei echten CPU-/Low-Einbrüchen, keine falschen Warnungen, niedriger Low heißt nicht Frame Generation abschalten), VRAM-Anzeige mit Belegung in % und Reserve in GB (geschätzt vs. gemessen klar getrennt), Individual-Änderungsprotokoll Regler Vorher (Auto) -> Nachher (Individuell) in App und PDF. / v1.37: PDF consistency check (all FPS/cards re-derived from the same calculation state before export, no stale/contradictory preset data), benchmark calibration (same GPU/resolution/DLSS mode/preset/CPU/game area weighted higher, DLSS Performance is not uncritically transferred to Balanced), separate 1% low safety check (stutter hint only for real CPU/low dips, no false warnings, a low 1% low does not mean switching frame generation off), VRAM display with usage % and reserve GB (estimated vs. measured clearly separated), Individual change log slider before (Auto) -> after (Individual) in app and PDF.
 
 v1.36 Test (Accuracy, TEST-BUILD): Benchmark-Gewichtung zusätzlich Quellenqualität/Konfidenz/unabhängige Messungen/Streuung, ±3 FPS nur bei hoher Qualität ohne Konflikt, 1%-Low konsistent, Konfliktgruppen CPU+Ray Reconstruction, Backtesting Leave-one-out 348 Anker (Bericht im Paket). / v1.36 Test (Accuracy, TEST BUILD): benchmark weighting also source quality/confidence/independent measurements/spread, ±3 FPS only high quality without conflict, consistent 1% low, conflict groups CPU+ray reconstruction, leave-one-out backtesting over 348 anchors (report in package).
