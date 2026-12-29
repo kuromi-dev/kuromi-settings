@@ -1,4 +1,4 @@
-# Kuromi Settings v1.34
+# Kuromi Settings v1.35
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.32` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.35` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.35: Bugfix Individual-Preset-Solver Prioritäts-Weiche: Auto (Bestes Preset) wird zuerst geprüft – erreicht es deine Wunsch-FPS bzw. Wunsch-Render-FPS, werden seine Einstellungen 1:1 übernommen, statt sie neu zusammenzubauen. DLSS wird nie gesenkt, nur um Smart-Preset-Optimierungen (Volumen-Nebel/Wolken Niedrig, Kontaktschatten Aus) wieder hochzudrehen. Braucht es noch mehr FPS, bleiben die Smart-Regler immer aktiv und andere Regler (Schatten, Beleuchtung, Reflexionen) werden gesenkt, bevor DLSS von Qualität auf Ausgewogen geht. / v1.35: Bug fix Individual preset solver priority gate: Auto (best preset) is checked first – if it reaches your desired FPS / desired render FPS, its settings are adopted 1:1 instead of being rebuilt. DLSS is never lowered just to raise smart-preset optimizations back up (volumetric fog/clouds Low, contact shadows Off). If more FPS are still needed, the smart sliders always stay active and other sliders (shadows, lighting, reflections) are lowered before DLSS goes from Quality to Balanced.
 
 v1.34: Textur-Deckel passt jetzt zum VRAM deiner Grafikkarte und gilt in allen Modi, auch Individuell Wunsch-Render-FPS: 8 GB höchstens Hoch (Mittel, wenn die Reserve es verlangt), 12 GB höchstens Hoch/Sehr hoch und nie Kinoreif/Cinematic/Supreme bzw. die höchste Stufe des Spiels, 16 GB und mehr darf höher, wenn mindestens 1,0 GB VRAM-Reserve bleibt (12 GB: sicher unter 11,0 GB). PDF: Vergleichstabelle Seite 1 ohne doppelten Individual-Titel („Individuell (60 Render-FPS) · 4K · Basis: Hoch (Smart Preset)“) und kompaktes Layout bei aktivem Individual, letzte Zeile Niedrige Latenz/Reflex auf Seite 4 statt fast leerer Seite 5. / v1.34: texture ceiling now matches your graphics card's VRAM and applies in every mode, including Individual desired render FPS: 8 GB at most High (Medium if the reserve requires it), 12 GB at most High/Very high and never Cinematic/Supreme or the game's highest step, 16 GB and above may go higher while at least 1.0 GB VRAM reserve remains (12 GB: safely below 11.0 GB). PDF: page-1 comparison table without duplicated Individual title (“Individual (60 render FPS) · 4K · Basis: High (Smart Preset)”) and compact layout with active Individual, last row Low latency/Reflex on page 4 instead of a near-empty page 5.
 
