@@ -1,4 +1,4 @@
-# Kuromi Settings v1.39
+# Kuromi Settings v1.40
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.39` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.40` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.40: Granularer Solver: Fehlen nur wenige FPS bis zum Ziel, wird nicht mehr das ganze Preset gewechselt – stattdessen werden einzelne Regler gezielt eine Stufe gesenkt, bis das Ziel mit 2–3 FPS Puffer erreicht ist (Ziel +2–3), alles andere bleibt unverändert. Das Änderungsprotokoll ist jetzt deutsch lokalisiert und nennt nur die tatsächlich gesenkten Regler. Außerdem Performance verbessert: Preset-Wechsel und PDF-Erstellung laufen spürbar schneller. / v1.40: Granular solver: if only a few FPS are missing to reach the target, the whole preset is no longer switched – instead individual sliders are lowered one step at a time until the target is reached with a 2–3 FPS buffer (target +2–3), everything else stays unchanged. The change log is now localised in German and lists only the sliders actually lowered. Performance also improved: switching presets and creating the PDF are noticeably faster.
 
 v1.39: Solver-Priorität Grafikqualität vor Upscaling-Upgrade: Kein DLSS-Upgrade auf Kosten der Grafikqualität – ausgehend von Hoch mit DLSS Balanced (Ausgewogen) geht der Solver nie auf DLSS Quality (Qualität), wenn dafür mehr als 2 Regler auf Mittel/Niedrig gesenkt werden müssten; in 4K gilt Beleuchtung/Schatten/Vegetation Hoch + DLSS Balanced > Mittel/Niedrig + DLSS Quality. DLSS Balanced (58 %) -> Quality (67 %) kostet in 4K GPU-limitiert 15–18 % Render-FPS und wird voll gegen die Regler-Ersparnisse gerechnet. Fehlen bei DLSS Balanced FPS, ist die Senkreihenfolge: Volumetrics Niedrig, Haar Mittel/Niedrig, Globale Beleuchtung Mittel, Schatten Mittel, Reflexionen & Vegetation Mittel als letzter Schritt. / v1.39: Solver priority graphics quality before upscaling upgrade: no DLSS upgrade at the expense of graphics quality – starting from High with DLSS Balanced, the solver never moves to DLSS Quality if more than 2 sliders would have to be lowered to Medium/Low; at 4K, lighting/shadows/vegetation High + DLSS Balanced > Medium/Low + DLSS Quality. DLSS Balanced (58%) -> Quality (67%) costs 15-18% rendered FPS at 4K when GPU-limited and is counted in full against the slider savings. If FPS are missing with DLSS Balanced, the lowering order is: volumetrics Low, hair Medium/Low, global illumination Medium, shadows Medium, reflections & vegetation Medium as the last step.
 
