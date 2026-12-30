@@ -1,4 +1,4 @@
-# Kuromi Settings v1.45
+# Kuromi Settings v1.46
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 Individual-Preset mit Wunsch-FPS in den Einstellungen, daneben Haken „Render-FPS“ (aus = Anzeige-FPS wie bisher, an = echte Render-FPS vor Bildgenerierung, Kachel/UI/PDF zeigen klar „Individuell 60 Render-FPS“); DB-/Feature-Stand (DB-Version, letzter Check, Feature-Prüfstand, veraltete Einträge) nur in den Einstellungen, kein Banner in der Hauptansicht. PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.10.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 27.939 Regler). Ehrliche Coverage: 415 Benchmark-Anker bei 113/559 Spielen (446 Spiele reine Modellschätzung), echte recherchierte Menüs bei 36/559 Spielen (855 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Feature-Stand mit Datum/Quelle geprüft bei 15/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
+Datenbank v1.11.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 25.837 Regler). Ehrliche Coverage: 454 Benchmark-Anker bei 128/559 Spielen (431 Spiele reine Modellschätzung), echte recherchierte Menüs bei 102/559 Spielen (2.209 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Top-100 (aktuellste/meistgespielte/Top-Spiele): 94/100 echte Menüs, 77/100 mit Ankern, Feature-Stand mit Datum/Quelle geprüft bei 77/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.45` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.46` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,13 +45,15 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.10.0 embedded (183 GPUs, 189 CPUs, 559 games, 27,939 settings). Honest coverage: 415 benchmark anchors across 113/559 games (446 games are pure model estimates), researched real menus for 36/559 games (855 researched settings, all other settings are marked generic), feature support verified with date/source for 15/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
+Database v1.11.0 embedded (183 GPUs, 189 CPUs, 559 games, 25,837 settings). Honest coverage: 454 benchmark anchors across 128/559 games (431 games are pure model estimates), researched real menus for 102/559 games (2,209 researched settings, all other settings are marked generic), Top 100 (latest/most-played/top games): 94/100 real menus, 77/100 with anchors, feature support verified with date/source for 77/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.46 (Abdeckung): DB v1.11.0 – 66 neue echte Menüs für Top-Spiele (jetzt 102/559, Top-100 94/100; Ausnahmen ehrlich: Gran Turismo 7/Demon's Souls ohne PC-Version, Lethal Company/Half-Life: Alyx/Among Us/Ori mit Mini-Menüs), 39 neue Benchmark-Anker (jetzt 454 bei 128/559, Top-100 77/100), Feature-Flags für alle 66 Spiele mit Quelle/Datum geprüft (77/559). Nur belegte Quellen, keine erfundenen Regler/Werte. / v1.46 (coverage): DB v1.11.0 – 66 new real menus for top games (now 102/559, Top 100 94/100; honest exceptions: Gran Turismo 7/Demon's Souls have no PC version, Lethal Company/Half-Life: Alyx/Among Us/Ori have mini menus), 39 new benchmark anchors (now 454 across 128/559, Top 100 77/100), feature flags verified with source/date for all 66 games (77/559). Verified sources only, no invented settings/values.
 
 v1.45 (Daten): DB v1.10.0 – 24 neue echte Menüs (u. a. Fortnite, CS2, Apex, Warzone, Overwatch 2, R6 Siege, PUBG, Marvel Rivals, Rocket League, LoL, Dota 2, Battlefield 6, GTA V Legacy, Minecraft Java, Skyrim, GoW Ragnarök, Horizon Forbidden West, Spider-Man Remastered, TLOU Part I, Diablo IV, Fallout 4, Control, Metro Exodus, RE Village; jetzt 36/559), 67 neue Benchmark-Anker (jetzt 415 bei 113/559, u. a. erstmals Fortnite/Valorant/Clair Obscur/Apex/Warzone/Overwatch 2/R6/PUBG/LoL/Rocket League), Feature-Flag-Korrekturen (u. a. Fortnite kein FSR/keine FG, Apex kein Upscaler, GTA V Legacy kein DLSS/FSR/RT). Kalibrierung: weiche CPU-Decke + Modell-Bandfaktor. Backtest LOO: MedAPE 15,6 % (vorher 18,1 %), Bias −9,1 % (vorher −12,8 %), Bereichs-Abdeckung 66,7 % (vorher 45,1 %) – ehrlich noch nicht am Endpunkt (Bias ±3 %, Abdeckung ~80 %). / v1.45 (data): DB v1.10.0 – 24 new real menus (incl. Fortnite, CS2, Apex, Warzone, Overwatch 2, R6 Siege, PUBG, Marvel Rivals, Rocket League, LoL, Dota 2, Battlefield 6, GTA V Legacy, Minecraft Java, Skyrim, GoW Ragnarök, Horizon Forbidden West, Spider-Man Remastered, TLOU Part I, Diablo IV, Fallout 4, Control, Metro Exodus, RE Village; now 36/559), 67 new benchmark anchors (now 415 across 113/559, incl. first anchors for Fortnite/Valorant/Clair Obscur/Apex/Warzone/Overwatch 2/R6/PUBG/LoL/Rocket League), feature-flag corrections (e.g. Fortnite no FSR/no FG, Apex no upscaler, GTA V Legacy no DLSS/FSR/RT). Calibration: soft CPU ceiling + model band factor. Backtest LOO: MedAPE 15.6% (was 18.1%), bias −9.1% (was −12.8%), range coverage 66.7% (was 45.1%) – honestly not at the endpoint yet (bias ±3%, coverage ~80%).
 
