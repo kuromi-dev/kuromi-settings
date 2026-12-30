@@ -1,4 +1,4 @@
-# Kuromi Settings v1.44
+# Kuromi Settings v1.45
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 Individual-Preset mit Wunsch-FPS in den Einstellungen, daneben Haken „Render-FPS“ (aus = Anzeige-FPS wie bisher, an = echte Render-FPS vor Bildgenerierung, Kachel/UI/PDF zeigen klar „Individuell 60 Render-FPS“); DB-/Feature-Stand (DB-Version, letzter Check, Feature-Prüfstand, veraltete Einträge) nur in den Einstellungen, kein Banner in der Hauptansicht. PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.9.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 28.582 Regler). Ehrliche Coverage: 348 Benchmark-Anker bei 103/559 Spielen (456 Spiele reine Modellschätzung), echte recherchierte Menüs bei 12/559 Spielen (318 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Feature-Stand mit Datum/Quelle geprüft bei 15/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
+Datenbank v1.10.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 27.939 Regler). Ehrliche Coverage: 415 Benchmark-Anker bei 113/559 Spielen (446 Spiele reine Modellschätzung), echte recherchierte Menüs bei 36/559 Spielen (855 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Feature-Stand mit Datum/Quelle geprüft bei 15/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.44` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.45` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,13 +45,15 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.9.0 embedded (183 GPUs, 189 CPUs, 559 games, 28,582 settings). Honest coverage: 348 benchmark anchors across 103/559 games (456 games are pure model estimates), researched real menus for 12/559 games (318 researched settings, all other settings are marked generic), feature support verified with date/source for 15/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
+Database v1.10.0 embedded (183 GPUs, 189 CPUs, 559 games, 27,939 settings). Honest coverage: 415 benchmark anchors across 113/559 games (446 games are pure model estimates), researched real menus for 36/559 games (855 researched settings, all other settings are marked generic), feature support verified with date/source for 15/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.45 (Daten): DB v1.10.0 – 24 neue echte Menüs (u. a. Fortnite, CS2, Apex, Warzone, Overwatch 2, R6 Siege, PUBG, Marvel Rivals, Rocket League, LoL, Dota 2, Battlefield 6, GTA V Legacy, Minecraft Java, Skyrim, GoW Ragnarök, Horizon Forbidden West, Spider-Man Remastered, TLOU Part I, Diablo IV, Fallout 4, Control, Metro Exodus, RE Village; jetzt 36/559), 67 neue Benchmark-Anker (jetzt 415 bei 113/559, u. a. erstmals Fortnite/Valorant/Clair Obscur/Apex/Warzone/Overwatch 2/R6/PUBG/LoL/Rocket League), Feature-Flag-Korrekturen (u. a. Fortnite kein FSR/keine FG, Apex kein Upscaler, GTA V Legacy kein DLSS/FSR/RT). Kalibrierung: weiche CPU-Decke + Modell-Bandfaktor. Backtest LOO: MedAPE 15,6 % (vorher 18,1 %), Bias −9,1 % (vorher −12,8 %), Bereichs-Abdeckung 66,7 % (vorher 45,1 %) – ehrlich noch nicht am Endpunkt (Bias ±3 %, Abdeckung ~80 %). / v1.45 (data): DB v1.10.0 – 24 new real menus (incl. Fortnite, CS2, Apex, Warzone, Overwatch 2, R6 Siege, PUBG, Marvel Rivals, Rocket League, LoL, Dota 2, Battlefield 6, GTA V Legacy, Minecraft Java, Skyrim, GoW Ragnarök, Horizon Forbidden West, Spider-Man Remastered, TLOU Part I, Diablo IV, Fallout 4, Control, Metro Exodus, RE Village; now 36/559), 67 new benchmark anchors (now 415 across 113/559, incl. first anchors for Fortnite/Valorant/Clair Obscur/Apex/Warzone/Overwatch 2/R6/PUBG/LoL/Rocket League), feature-flag corrections (e.g. Fortnite no FSR/no FG, Apex no upscaler, GTA V Legacy no DLSS/FSR/RT). Calibration: soft CPU ceiling + model band factor. Backtest LOO: MedAPE 15.6% (was 18.1%), bias −9.1% (was −12.8%), range coverage 66.7% (was 45.1%) – honestly not at the endpoint yet (bias ±3%, coverage ~80%).
 
 v1.44 (Datenbank/Validator): DB v1.9.0 mit neuen Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation – nur wo belegt, sonst aus), Phantom-Optionen flag-konform entfernt (z. B. kein TSR/DLSS/FG/HDR bei Valorant, FG-Faktor 3x/4x nur mit Multi Frame Generation), echte Menüs für Valorant (19 Regler, NVIDIA Reflex, kein FOV-Regler) und Clair Obscur korrigiert (Max FPS nur 30/60/120/Unbegrenzt, kein FOV 90/138), falsche Engine-Angaben korrigiert (u. a. Diablo IV, World of Warcraft, Destiny 2 waren fälschlich Unreal Engine 4), settings_count und Kalibrierungs-Ansprüche ohne Anker bereinigt. Der DB-Validator prüft jetzt die Invarianten Flag↔Regler, FG-Faktor und Kalibrierung↔Anker plus Schema und aktuelle Versionen; rot = kein Release. Ehrlich bleibt: nur 12/559 Spiele haben ein echtes Menü und 103/559 Benchmark-Anker. / v1.44 (database/validator): DB v1.9.0 with new feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation – only where verified, otherwise off), phantom options removed to match the flags (e.g. no TSR/DLSS/FG/HDR in Valorant, FG factor 3x/4x only with multi frame generation), real menus for Valorant (19 settings, NVIDIA Reflex, no FOV slider) and Clair Obscur corrected (max FPS only 30/60/120/unlimited, no FOV 90/138), wrong engine entries corrected (Diablo IV, World of Warcraft and Destiny 2 were wrongly listed as Unreal Engine 4, among others), settings_count and anchor-less calibration claims cleaned up. The DB validator now checks the flag↔setting, FG-factor and calibration↔anchor invariants plus schema and current versions; red = no release. Honestly: only 12/559 games have a real menu and 103/559 have benchmark anchors.
 
