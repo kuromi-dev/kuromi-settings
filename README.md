@@ -1,4 +1,4 @@
-# Kuromi Settings v1.52
+# Kuromi Settings v1.53
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.52` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.53` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.53 (Genauigkeit Richtung 90 %): Rekalibrierung ehrlich gemessen – Backtest LOO (451 Fälle) Median-Fehler 11,1 % (vorher 16,5 %), Bias −2,2 % (vorher −9,9 %), Bereichs-Abdeckung 81,2 % (vorher 63,8 %). Fixes: Puffer 0–1 % statt 2–4 %, CPU-Decke ohne Haircut, Ankergewicht/Kandidaten (Top-5, Distanz, Host-Diskont), Dedup volle Konfiguration, Label-Normalisierung (2160p=4K, Very High/Maximum), VR-/Zielwert-Anker keine Basis, Preset-/Auflösungsfaktoren empirisch, asymmetrischer Bereich. Ehrlich: 90 % (Median ≤10 %) noch nicht erreicht, Quellen-Holdout 26,9 %. / v1.53 (accuracy towards 90%): honest recalibration – LOO backtest (451 cases) median error 11.1% (was 16.5%), bias −2.2% (was −9.9%), range coverage 81.2% (was 63.8%). Fixes: 0–1% buffer, CPU ceiling without haircut, anchor weight/candidates, full-config dedup, label normalisation, VR/target anchors not a basis, empirical preset/resolution factors, asymmetric range. Honestly: 90% (median ≤10%) not yet reached, source holdout 26.9%.
 
 v1.52 (kritische Fixes, DB unverändert v1.13.0): Ein PDF-Fehler wird nie mehr als .pdf-Datei gespeichert – der Server meldet Fehler mit echtem HTTP-Fehlerstatus und die UI prüft Status und Content-Type, bevor ein Download startet; stattdessen erscheint die Fehlermeldung. Split-Texturen (Charakter-/Umgebungs-Texturqualität, z. B. Phantom Blade Zero, Forza Horizon 4) bekommen denselben VRAM-/Textur-Deckel wie die normale Texturqualität. Das Änderungsprotokoll in der UI markiert generische (unbestätigte) Regler jetzt wie das PDF. Beim Anwenden in die Einstellungsdatei steht ehrlich dabei, wenn nur ein Teil der Regler geschrieben wurde (wie viele geschrieben, wie viele nicht angewendet und welche im Spiel einzustellen sind). BACKTEST.txt wurde mit dem v1.52-Code neu erzeugt. / v1.52 (critical fixes, database unchanged v1.13.0): a PDF error is never saved as a .pdf file again – the server reports errors with a real HTTP error status and the UI checks status and content type before any download starts; the error message is shown instead. Split textures (character/environment texture quality, e.g. Phantom Blade Zero, Forza Horizon 4) now get the same VRAM/texture cap as regular texture quality. The change log in the UI now marks generic (unverified) sliders like the PDF does. Applying to the settings file now honestly says when only part of the sliders was written (how many written, how many not applied and which ones to set in game). BACKTEST.txt was regenerated with the v1.52 code.
 
