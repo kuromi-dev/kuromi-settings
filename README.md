@@ -1,4 +1,4 @@
-# Kuromi Settings v1.50
+# Kuromi Settings v1.51
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 Individual-Preset mit Wunsch-FPS in den Einstellungen, daneben Haken „Render-FPS“ (aus = Anzeige-FPS wie bisher, an = echte Render-FPS vor Bildgenerierung, Kachel/UI/PDF zeigen klar „Individuell 60 Render-FPS“); DB-/Feature-Stand (DB-Version, letzter Check, Feature-Prüfstand, veraltete Einträge) nur in den Einstellungen, kein Banner in der Hauptansicht. PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.12.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 25.692 Regler). Ehrliche Coverage: 477 Benchmark-Anker bei 136/559 Spielen (423 Spiele reine Modellschätzung), echte recherchierte Menüs bei 106/559 Spielen (2.230 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Top-100 (aktuellste/meistgespielte/Top-Spiele): 98/100 echte Menüs, 85/100 mit Ankern, 85/100 perfekt (Menü+Anker), Feature-Stand mit Datum/Quelle geprüft bei 83/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
+Datenbank v1.13.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 9.721 Regler). Ehrliche Coverage: 477 Benchmark-Anker bei 136/559 Spielen (423 Spiele reine Modellschätzung), geprüfte Menüs bei 527/559 Spielen (7814 geprüfte Regler aus validierten Quellen PCGamingWiki/offiziell/seriöse Guides; 32 Spiele ehrlich ohne geprüftes Menü, darunter ohne PC-Version/nicht erschienen, deren Regler bleiben als generisch markiert), Top-100 (aktuellste/meistgespielte/Top-Spiele): 98/100 echte Menüs, 85/100 mit Ankern, 85/100 perfekt (Menü+Anker), Feature-Stand mit Datum/Quelle geprüft bei 83/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.50` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.51` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,13 +45,15 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 Individual preset with desired FPS in the settings, next to it a "Render FPS" checkbox (unchecked = displayed FPS as before, checked = real render FPS before frame generation, card/UI/PDF clearly show "Individual 60 render FPS"); DB/feature status (DB version, last check, feature check date, stale entries) only in the settings, no banner in the main view. PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.12.0 embedded (183 GPUs, 189 CPUs, 559 games, 25,692 settings). Honest coverage: 477 benchmark anchors across 136/559 games (423 games are pure model estimates), researched real menus for 106/559 games (2,230 researched settings, all other settings are marked generic), Top 100 (latest/most-played/top games): 98/100 real menus, 85/100 with anchors, 85/100 perfect (menu+anchor), feature support verified with date/source for 83/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
+Database v1.13.0 embedded (183 GPUs, 189 CPUs, 559 games, 9,721 settings). Honest coverage: 477 benchmark anchors across 136/559 games (423 games are pure model estimates), verified menus for 527/559 games (7814 verified settings from validated sources PCGamingWiki/official/reputable guides; 32 games honestly without a verified menu, including no PC version/unreleased, their settings stay marked generic), Top 100 (latest/most-played/top games): 98/100 real menus, 85/100 with anchors, 85/100 perfect (menu+anchor), feature support verified with date/source for 83/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.51: Alle 559 Spiele nachgeprüft – geprüfte Menü-Settings aus validierten Quellen (PCGamingWiki/offiziell/seriöse Guides) für 527/559 Spiele, nur Settings die wirklich im Spiel vorkommen, Optionen exakt wie belegt, nichts erfunden. 32 Spiele ehrlich ohne geprüftes Menü (u. a. GTA VI, Gran Turismo 7, Bloodborne, Demon's Souls, The Witcher 4, Fable: keine PC-Version/nicht erschienen; Rest keine validierte Menü-Quelle gefunden) – dort bleiben Regler als generisch markiert statt erfunden. / v1.51: all 559 games re-checked – verified menu settings from validated sources for 527/559 games, only settings that really exist in game, exact options, nothing invented; 32 games honestly without a verified menu stay marked generic.
 
 v1.50 (Finale): Finale Version – die Bibliothek wird bei jedem Programmstart mit der aktuellen Datenbank abgeglichen und aktuell gehalten (Online-Update per GitHub, eingebettete Datenbank als Fallback, kein Downgrade auf einen älteren Datenbankstand). Quellen- und Feature-Angaben zählen nur mit Datum und Quelle als geprüft; ungeprüfte oder veraltete Einträge werden in den Einstellungen ehrlich gekennzeichnet statt als aktuell verkauft. / v1.50 (final): Final version – the library is matched against the current database on every program start and kept up to date (online update via GitHub, embedded database as fallback, no downgrade to an older database state). Source and feature details only count as verified with a date and a source; unverified or stale entries are honestly labelled in the settings instead of being sold as current.
 
