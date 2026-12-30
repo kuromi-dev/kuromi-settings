@@ -1,4 +1,4 @@
-# Kuromi Settings v1.47
+# Kuromi Settings v1.48
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.47` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.48` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.48 (Audit-Korrekturen): Alle Funde der PDF-Prüfung allgemein behoben – Hoch-PDFs tragen jetzt ihren eigenen Kopf statt Auto, Fortnite Hoch ist freie hohe Grafik mit DirectX 12 und einem einzigen FPS-Wert, das Änderungsprotokoll zeigt den echten Unterschied inkl. Basiswechsel, keine doppelten Regler mehr, Texturen bleiben in 4K unter dem VRAM-Deckel, Auto nutzt das Zielband 50–55 Render-FPS oder begründet ehrlich, warum es darüber bleibt. Dazu Score- und VRAM-Balken im PDF, konsistente Bereiche/Abweichungen und ein Validator, der widersprüchliche PDFs gar nicht erst exportiert. / v1.48 (audit fixes): every finding from the PDF audit fixed in general – High PDFs now carry their own header instead of Auto, Fortnite High is free high graphics with DirectX 12 and a single FPS value, the change log shows the real difference including basis changes, no duplicate sliders, textures stay under the VRAM cap in 4K, Auto uses the 50-55 rendered-FPS target band or honestly explains why it stays above it. Plus score and VRAM bars in the PDF, consistent ranges/deviations and a validator that blocks contradictory PDFs from being exported.
 
 v1.47 (Top-100 perfekt): DB v1.12.0 – echte Mini-Menüs für Lethal Company, Half-Life: Alyx, Among Us und Ori (Top-100-Menüs 98/100; Gran Turismo 7/Demon's Souls offiziell ohne PC-Version), 23 neue Benchmark-Anker für Split Fiction, Genshin Impact, It Takes Two, Street Fighter 6, Kingdom Hearts III, Mortal Kombat 1, Half-Life: Alyx und Ori (jetzt 477 bei 136/559, Top-100 85/100 mit Anker, 85/100 perfekt). Gedeckelte/Schwellen-Anker (fps_cap/avg_is_threshold) sind Belege, werden aber nie als ungedeckelte Skalierungsbasis oder Backtest-Fall genutzt; Engine-Caps SF6/MK1/Genshin 60, Split Fiction 120. 15 Top-100-Spiele bleiben ehrlich nicht perfekt (kein belastbarer Anker bzw. keine PC-Version), keine erfundenen Werte. / v1.47 (Top 100 perfect): DB v1.12.0 – real mini menus for Lethal Company, Half-Life: Alyx, Among Us and Ori (Top 100 menus 98/100; Gran Turismo 7/Demon's Souls officially have no PC version), 23 new benchmark anchors for Split Fiction, Genshin Impact, It Takes Two, Street Fighter 6, Kingdom Hearts III, Mortal Kombat 1, Half-Life: Alyx and Ori (now 477 across 136/559, Top 100 85/100 with anchors, 85/100 perfect). Capped/threshold anchors (fps_cap/avg_is_threshold) are evidence but never used as uncapped scaling basis or backtest cases; engine caps SF6/MK1/Genshin 60, Split Fiction 120. 15 Top-100 games honestly remain not perfect (no reliable anchor or no PC version), no invented values.
 
