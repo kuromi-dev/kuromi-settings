@@ -1,4 +1,4 @@
-# Kuromi Settings v1.48
+# Kuromi Settings v1.49
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.48` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.49` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.49: Alle 559 Spiele, alle Regler auf ungültige Werte geprüft – Validator-Gate, keine invalid values mehr in UI/PDF, Monster Hunter Wilds DLSS korrekt.
 
 v1.48 (Audit-Korrekturen): Alle Funde der PDF-Prüfung allgemein behoben – Hoch-PDFs tragen jetzt ihren eigenen Kopf statt Auto, Fortnite Hoch ist freie hohe Grafik mit DirectX 12 und einem einzigen FPS-Wert, das Änderungsprotokoll zeigt den echten Unterschied inkl. Basiswechsel, keine doppelten Regler mehr, Texturen bleiben in 4K unter dem VRAM-Deckel, Auto nutzt das Zielband 50–55 Render-FPS oder begründet ehrlich, warum es darüber bleibt. Dazu Score- und VRAM-Balken im PDF, konsistente Bereiche/Abweichungen und ein Validator, der widersprüchliche PDFs gar nicht erst exportiert. / v1.48 (audit fixes): every finding from the PDF audit fixed in general – High PDFs now carry their own header instead of Auto, Fortnite High is free high graphics with DirectX 12 and a single FPS value, the change log shows the real difference including basis changes, no duplicate sliders, textures stay under the VRAM cap in 4K, Auto uses the 50-55 rendered-FPS target band or honestly explains why it stays above it. Plus score and VRAM bars in the PDF, consistent ranges/deviations and a validator that blocks contradictory PDFs from being exported.
 
