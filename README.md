@@ -1,4 +1,4 @@
-# Kuromi Settings v1.46
+# Kuromi Settings v1.47
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -12,7 +12,7 @@ Modi: Mehr FPS (ohne Bildgenerierung, niedrige Settings, hohe native FPS) / Hohe
 Individual-Preset mit Wunsch-FPS in den Einstellungen, daneben Haken „Render-FPS“ (aus = Anzeige-FPS wie bisher, an = echte Render-FPS vor Bildgenerierung, Kachel/UI/PDF zeigen klar „Individuell 60 Render-FPS“); DB-/Feature-Stand (DB-Version, letzter Check, Feature-Prüfstand, veraltete Einträge) nur in den Einstellungen, kein Banner in der Hauptansicht. PDF-Export, Sprache DE/EN, Impressum zweisprachig, X-Menü
 beenden/Tray/Taskleiste/abbrechen, Minimieren in Taskleiste.
 
-Datenbank v1.11.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 25.837 Regler). Ehrliche Coverage: 454 Benchmark-Anker bei 128/559 Spielen (431 Spiele reine Modellschätzung), echte recherchierte Menüs bei 102/559 Spielen (2.209 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Top-100 (aktuellste/meistgespielte/Top-Spiele): 94/100 echte Menüs, 77/100 mit Ankern, Feature-Stand mit Datum/Quelle geprüft bei 77/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
+Datenbank v1.12.0 eingebettet (183 GPUs, 189 CPUs, 559 Spiele, 25.692 Regler). Ehrliche Coverage: 477 Benchmark-Anker bei 136/559 Spielen (423 Spiele reine Modellschätzung), echte recherchierte Menüs bei 106/559 Spielen (2.230 recherchierte Regler, alle übrigen Regler sind als generisch markiert), Top-100 (aktuellste/meistgespielte/Top-Spiele): 98/100 echte Menüs, 85/100 mit Ankern, 85/100 perfekt (Menü+Anker), Feature-Stand mit Datum/Quelle geprüft bei 83/559 Spielen. Neue Feature-Flags (TSR, Reflex, HDR, Ray Reconstruction, Multi Frame Generation) stehen nur dort auf „ja“, wo sie belegt sind; Phantom-Regler ohne Flag gibt es in der DB nicht mehr.
 Online-Update per GitHub-JSON (`data/gpus.json` usw. unter
 `https://raw.githubusercontent.com/kuromi-dev/kuromi-settings/main/data`,
 in den Einstellungen änderbar), Fallback immer eingebettet/Cache in
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.46` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.47` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -45,13 +45,15 @@ Modes: More FPS (without frame generation, low settings, high native FPS) / High
 PDF export, DE/EN language, bilingual imprint, close menu
 quit/tray/taskbar/cancel, minimize to taskbar.
 
-Database v1.11.0 embedded (183 GPUs, 189 CPUs, 559 games, 25,837 settings). Honest coverage: 454 benchmark anchors across 128/559 games (431 games are pure model estimates), researched real menus for 102/559 games (2,209 researched settings, all other settings are marked generic), Top 100 (latest/most-played/top games): 94/100 real menus, 77/100 with anchors, feature support verified with date/source for 77/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
+Database v1.12.0 embedded (183 GPUs, 189 CPUs, 559 games, 25,692 settings). Honest coverage: 477 benchmark anchors across 136/559 games (423 games are pure model estimates), researched real menus for 106/559 games (2,230 researched settings, all other settings are marked generic), Top 100 (latest/most-played/top games): 98/100 real menus, 85/100 with anchors, 85/100 perfect (menu+anchor), feature support verified with date/source for 83/559 games. New feature flags (TSR, Reflex, HDR, ray reconstruction, multi frame generation) are only set where verified; the DB no longer contains phantom settings without a flag. Online
 update via GitHub JSON with embedded/cache fallback in `Daten/db`.
 One check on start plus a button, no constant polling, background
 CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.47 (Top-100 perfekt): DB v1.12.0 – echte Mini-Menüs für Lethal Company, Half-Life: Alyx, Among Us und Ori (Top-100-Menüs 98/100; Gran Turismo 7/Demon's Souls offiziell ohne PC-Version), 23 neue Benchmark-Anker für Split Fiction, Genshin Impact, It Takes Two, Street Fighter 6, Kingdom Hearts III, Mortal Kombat 1, Half-Life: Alyx und Ori (jetzt 477 bei 136/559, Top-100 85/100 mit Anker, 85/100 perfekt). Gedeckelte/Schwellen-Anker (fps_cap/avg_is_threshold) sind Belege, werden aber nie als ungedeckelte Skalierungsbasis oder Backtest-Fall genutzt; Engine-Caps SF6/MK1/Genshin 60, Split Fiction 120. 15 Top-100-Spiele bleiben ehrlich nicht perfekt (kein belastbarer Anker bzw. keine PC-Version), keine erfundenen Werte. / v1.47 (Top 100 perfect): DB v1.12.0 – real mini menus for Lethal Company, Half-Life: Alyx, Among Us and Ori (Top 100 menus 98/100; Gran Turismo 7/Demon's Souls officially have no PC version), 23 new benchmark anchors for Split Fiction, Genshin Impact, It Takes Two, Street Fighter 6, Kingdom Hearts III, Mortal Kombat 1, Half-Life: Alyx and Ori (now 477 across 136/559, Top 100 85/100 with anchors, 85/100 perfect). Capped/threshold anchors (fps_cap/avg_is_threshold) are evidence but never used as uncapped scaling basis or backtest cases; engine caps SF6/MK1/Genshin 60, Split Fiction 120. 15 Top-100 games honestly remain not perfect (no reliable anchor or no PC version), no invented values.
 
 v1.46 (Abdeckung): DB v1.11.0 – 66 neue echte Menüs für Top-Spiele (jetzt 102/559, Top-100 94/100; Ausnahmen ehrlich: Gran Turismo 7/Demon's Souls ohne PC-Version, Lethal Company/Half-Life: Alyx/Among Us/Ori mit Mini-Menüs), 39 neue Benchmark-Anker (jetzt 454 bei 128/559, Top-100 77/100), Feature-Flags für alle 66 Spiele mit Quelle/Datum geprüft (77/559). Nur belegte Quellen, keine erfundenen Regler/Werte. / v1.46 (coverage): DB v1.11.0 – 66 new real menus for top games (now 102/559, Top 100 94/100; honest exceptions: Gran Turismo 7/Demon's Souls have no PC version, Lethal Company/Half-Life: Alyx/Among Us/Ori have mini menus), 39 new benchmark anchors (now 454 across 128/559, Top 100 77/100), feature flags verified with source/date for all 66 games (77/559). Verified sources only, no invented settings/values.
 
