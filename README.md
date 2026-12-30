@@ -1,4 +1,4 @@
-# Kuromi Settings v1.51
+# Kuromi Settings v1.52
 
 Eine startbare Windows-EXE ohne Installation (Go, Edge-App-Fenster wie
 Kuromi Steam Switcher, kein Admin). Oben automatisch erkannte Hardware
@@ -29,7 +29,7 @@ go test ./...
 ./Kuromi-Settings.exe --manual-pdf ANLEITUNG.pdf
 ```
 
-Paket: Ordner `Kuromi Settings v1.51` mit EXE, ANLEITUNG.txt/.pdf,
+Paket: Ordner `Kuromi Settings v1.52` mit EXE, ANLEITUNG.txt/.pdf,
 icon.ico, icon.png. Daten entstehen als Ordner `Daten` neben der EXE.
 
 ## English
@@ -52,6 +52,8 @@ CPU practically zero.
 
 Contact / Impressum: kuromi@mail.ch · github.com/kuromi-dev
 
+
+v1.52 (kritische Fixes, DB unverändert v1.13.0): Ein PDF-Fehler wird nie mehr als .pdf-Datei gespeichert – der Server meldet Fehler mit echtem HTTP-Fehlerstatus und die UI prüft Status und Content-Type, bevor ein Download startet; stattdessen erscheint die Fehlermeldung. Split-Texturen (Charakter-/Umgebungs-Texturqualität, z. B. Phantom Blade Zero, Forza Horizon 4) bekommen denselben VRAM-/Textur-Deckel wie die normale Texturqualität. Das Änderungsprotokoll in der UI markiert generische (unbestätigte) Regler jetzt wie das PDF. Beim Anwenden in die Einstellungsdatei steht ehrlich dabei, wenn nur ein Teil der Regler geschrieben wurde (wie viele geschrieben, wie viele nicht angewendet und welche im Spiel einzustellen sind). BACKTEST.txt wurde mit dem v1.52-Code neu erzeugt. / v1.52 (critical fixes, database unchanged v1.13.0): a PDF error is never saved as a .pdf file again – the server reports errors with a real HTTP error status and the UI checks status and content type before any download starts; the error message is shown instead. Split textures (character/environment texture quality, e.g. Phantom Blade Zero, Forza Horizon 4) now get the same VRAM/texture cap as regular texture quality. The change log in the UI now marks generic (unverified) sliders like the PDF does. Applying to the settings file now honestly says when only part of the sliders was written (how many written, how many not applied and which ones to set in game). BACKTEST.txt was regenerated with the v1.52 code.
 
 v1.51: Alle 559 Spiele nachgeprüft – geprüfte Menü-Settings aus validierten Quellen (PCGamingWiki/offiziell/seriöse Guides) für 527/559 Spiele, nur Settings die wirklich im Spiel vorkommen, Optionen exakt wie belegt, nichts erfunden. 32 Spiele ehrlich ohne geprüftes Menü (u. a. GTA VI, Gran Turismo 7, Bloodborne, Demon's Souls, The Witcher 4, Fable: keine PC-Version/nicht erschienen; Rest keine validierte Menü-Quelle gefunden) – dort bleiben Regler als generisch markiert statt erfunden. / v1.51: all 559 games re-checked – verified menu settings from validated sources for 527/559 games, only settings that really exist in game, exact options, nothing invented; 32 games honestly without a verified menu stay marked generic.
 
